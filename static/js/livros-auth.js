@@ -71,6 +71,20 @@ async function loadBooks() {
   const tokenResult = await request(() => auth.token());
   if (tokenResult.error || !tokenResult.data?.token) return false;
   const result = await fetch(apiUrl, { headers: { Authorization: `Bearer ${tokenResult.data.token}` } });
+  if (result.status === 403) {
+    const { status } = await result.json().catch(() => ({}));
+    showView(null);
+    backLoginButton.hidden = true;
+    logout.hidden = false;
+    deleteButton.hidden = false;
+    showMessage(
+      status === "rejected"
+        ? "Seu pedido de acesso não foi aprovado."
+        : "Sua conta está aguardando aprovação do autor. Depois da liberação, recarregue esta página para ver os livros.",
+      status === "rejected"
+    );
+    return true;
+  }
   if (!result.ok) return false;
   const { books } = await result.json();
   booksList.innerHTML = books

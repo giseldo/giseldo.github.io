@@ -14,7 +14,7 @@ function cors(request) {
   return {
     "Access-Control-Allow-Origin": allowedOrigins.has(origin) ? origin : "https://giseldo.github.io",
     "Access-Control-Allow-Headers": "Authorization, Content-Type",
-    "Access-Control-Allow-Methods": "GET, DELETE, OPTIONS",
+    "Access-Control-Allow-Methods": "GET, POST, DELETE, OPTIONS",
     "Content-Type": "application/json",
     "Vary": "Origin",
   };
@@ -29,7 +29,9 @@ async function authenticatedUser(request) {
   if (!authorization?.startsWith("Bearer ")) return null;
   try {
     const { payload } = await jwtVerify(authorization.slice(7), jwks, { issuer });
-    return typeof payload.sub === "string" ? payload.sub : null;
+    return typeof payload.sub === "string"
+      ? { id: payload.sub, email: typeof payload.email === "string" ? payload.email : null }
+      : null;
   } catch {
     return null;
   }
@@ -49,6 +51,8 @@ async function deleteAccount(request, userId) {
       RETURNING id::text AS id
     ), permissions AS (
       DELETE FROM book_permissions WHERE user_id IN (SELECT id FROM removed)
+    ), approvals AS (
+      DELETE FROM user_approvals WHERE user_id IN (SELECT id FROM removed)
     )
     SELECT id FROM removed
   `;
@@ -56,15 +60,77 @@ async function deleteAccount(request, userId) {
   return json(request, { deleted: true });
 }
 
+const adminIds = new Set((process.env.ADMIN_USER_IDS ?? "").split(",").map((v) => v.trim()).filter(Boolean));
+const adminEmails = new Set((process.env.ADMIN_EMAILS ?? "").split(",").map((v) => v.trim().toLowerCase()).filter(Boolean));
+
+function isAdmin(user) {
+  return adminIds.has(user.id) || (user.email && adminEmails.has(user.email.toLowerCase()));
+}
+
+async function handleAdmin(request, user) {
+  if (!isAdmin(user)) return json(request, { error: "Acesso restrito ao administrador" }, 403);
+
+  if (request.method === "GET") {
+    const [requests, books] = await Promise.all([
+      sql`SELECT user_id, email, status, requested_at FROM user_approvals WHERE status = 'pending' ORDER BY requested_at`,
+      sql`SELECT id, title FROM protected_books ORDER BY title`,
+    ]);
+    return json(request, { requests, books });
+  }
+
+  let body;
+  try { body = await request.json(); } catch { return json(request, { error: "Corpo inválido" }, 400); }
+  const { userId, action } = body ?? {};
+  if (typeof userId !== "string" || !userId) return json(request, { error: "Usuário inválido" }, 400);
+
+  if (action === "approve") {
+    const bookIds = Array.isArray(body.bookIds) ? body.bookIds.filter((id) => typeof id === "string") : [];
+    await sql`
+      INSERT INTO user_approvals (user_id, status, decided_at)
+      VALUES (${userId}, 'approved', now())
+      ON CONFLICT (user_id) DO UPDATE SET status = 'approved', decided_at = now()
+    `;
+    if (bookIds.length) {
+      await sql`
+        INSERT INTO book_permissions (user_id, book_id)
+        SELECT ${userId}, id FROM protected_books WHERE id = ANY(${bookIds})
+        ON CONFLICT DO NOTHING
+      `;
+    }
+    return json(request, { ok: true });
+  }
+  if (action === "reject") {
+    await sql`UPDATE user_approvals SET status = 'rejected', decided_at = now() WHERE user_id = ${userId}`;
+    return json(request, { ok: true });
+  }
+  return json(request, { error: "Ação inválida" }, 400);
+}
+
 export default {
   async fetch(request) {
     if (request.method === "OPTIONS") return new Response(null, { headers: cors(request) });
-    if (request.method !== "GET" && request.method !== "DELETE") return json(request, { error: "Método não permitido" }, 405);
+    const isAdminRoute = new URL(request.url).pathname.replace(/\/+$/, "").endsWith("/admin");
+    const allowed = isAdminRoute ? ["GET", "POST"] : ["GET", "DELETE"];
+    if (!allowed.includes(request.method)) return json(request, { error: "Método não permitido" }, 405);
 
-    const userId = await authenticatedUser(request);
-    if (!userId) return json(request, { error: "Faça login para acessar os livros" }, 401);
+    const user = await authenticatedUser(request);
+    if (!user) return json(request, { error: "Faça login para acessar os livros" }, 401);
+    if (isAdminRoute) return handleAdmin(request, user);
+    const userId = user.id;
 
+    // Excluir a própria conta vale para qualquer usuário logado, aprovado ou não.
     if (request.method === "DELETE") return deleteAccount(request, userId);
+
+    // Registra o primeiro acesso como pendente; a aprovação é feita na página de administração.
+    await sql`
+      INSERT INTO user_approvals (user_id, email)
+      VALUES (${userId}, ${user.email})
+      ON CONFLICT (user_id) DO NOTHING
+    `;
+    const [approval] = await sql`SELECT status FROM user_approvals WHERE user_id = ${userId}`;
+    if (approval?.status !== "approved") {
+      return json(request, { status: approval?.status ?? "pending", books: [] }, 403);
+    }
 
     const books = await sql`
       SELECT b.id, b.title, b.description, b.file_key

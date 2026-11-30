@@ -67,6 +67,13 @@ async function listarLivros(sql) {
 async function alterar(sql, acao, email, pedidos) {
   const usuario = await buscarUsuario(sql, email);
   const livros = await resolverLivros(sql, pedidos);
+  if (acao === "liberar") {
+    await sql`
+      INSERT INTO user_approvals (user_id, email, status, decided_at)
+      VALUES (${usuario.id}, ${usuario.email}, 'approved', now())
+      ON CONFLICT (user_id) DO UPDATE SET status = 'approved', decided_at = now()
+    `;
+  }
   const alterados = acao === "liberar"
     ? await sql`
         INSERT INTO book_permissions (user_id, book_id)
