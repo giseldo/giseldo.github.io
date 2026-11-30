@@ -14,7 +14,7 @@ function cors(request) {
   return {
     "Access-Control-Allow-Origin": allowedOrigins.has(origin) ? origin : "https://giseldo.github.io",
     "Access-Control-Allow-Headers": "Authorization, Content-Type",
-    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "Access-Control-Allow-Methods": "GET, POST, DELETE, OPTIONS",
     "Content-Type": "application/json",
     "Vary": "Origin",
   };
@@ -35,6 +35,29 @@ async function authenticatedUser(request) {
   } catch {
     return null;
   }
+}
+
+// Apaga a conta do próprio usuário. O ID vem do token verificado, nunca do corpo do pedido.
+// O e-mail digitado na confirmação precisa ser o da conta. Sessões e credenciais saem em cascata.
+async function deleteAccount(request, userId) {
+  const body = await request.json().catch(() => null);
+  const email = typeof body?.email === "string" ? body.email.trim() : "";
+  if (!email) return json(request, { error: "Confirme o e-mail da conta" }, 400);
+
+  const deleted = await sql`
+    WITH removed AS (
+      DELETE FROM neon_auth."user"
+      WHERE id::text = ${userId} AND lower(email) = lower(${email})
+      RETURNING id::text AS id
+    ), permissions AS (
+      DELETE FROM book_permissions WHERE user_id IN (SELECT id FROM removed)
+    ), approvals AS (
+      DELETE FROM user_approvals WHERE user_id IN (SELECT id FROM removed)
+    )
+    SELECT id FROM removed
+  `;
+  if (!deleted.length) return json(request, { error: "O e-mail não corresponde à conta" }, 403);
+  return json(request, { deleted: true });
 }
 
 const adminIds = new Set((process.env.ADMIN_USER_IDS ?? "").split(",").map((v) => v.trim()).filter(Boolean));
@@ -87,16 +110,18 @@ export default {
   async fetch(request) {
     if (request.method === "OPTIONS") return new Response(null, { headers: cors(request) });
     const isAdminRoute = new URL(request.url).pathname.replace(/\/+$/, "").endsWith("/admin");
-    if (request.method !== "GET" && !(isAdminRoute && request.method === "POST")) {
-      return json(request, { error: "Método não permitido" }, 405);
-    }
+    const allowed = isAdminRoute ? ["GET", "POST"] : ["GET", "DELETE"];
+    if (!allowed.includes(request.method)) return json(request, { error: "Método não permitido" }, 405);
 
     const user = await authenticatedUser(request);
     if (!user) return json(request, { error: "Faça login para acessar os livros" }, 401);
     if (isAdminRoute) return handleAdmin(request, user);
     const userId = user.id;
 
-    // Registra o primeiro acesso como pendente; a aprovação é feita manualmente no Neon.
+    // Excluir a própria conta vale para qualquer usuário logado, aprovado ou não.
+    if (request.method === "DELETE") return deleteAccount(request, userId);
+
+    // Registra o primeiro acesso como pendente; a aprovação é feita na página de administração.
     await sql`
       INSERT INTO user_approvals (user_id, email)
       VALUES (${userId}, ${user.email})
