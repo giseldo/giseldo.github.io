@@ -73,5 +73,5 @@ pygmentsCodefencesGuessSyntax = true
 [[menu.main]]
     name = "Livros"
     identifier = "livros"
-    url = "https://github.com/giseldo/books"
+    url = "https://giseldo.github.io/books/"
     weight = 2
