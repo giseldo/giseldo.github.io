@@ -69,3 +69,9 @@ pygmentsCodefencesGuessSyntax = true
     url = "http://youtube.com/giseldoneo"
     weight = 4
 
+
+[[menu.main]]
+    name = "Livros"
+    identifier = "livros"
+    url = "https://github.com/giseldo/books"
+    weight = 2

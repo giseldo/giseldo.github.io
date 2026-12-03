@@ -1,1 +1,19 @@
-{{ partial "catalogo-redirect.html" . }}
+{{ define "main" }}
+  <div class="content container">
+    <div class="posts-list">
+      {{ $pag := .Paginate (where site.RegularPages "Type" "in" site.Params.mainSections) }}
+      {{ range $pag.Pages }}
+        {{ partial "post_preview" . }}
+      {{ end }}
+    </div>
+
+    {{ partial "pager.html" . }}
+
+    {{- /* Texto de boas-vindas (content/_index.md): fica depois das postagens */ -}}
+    {{ with .Content }}
+      <section class="card prose">
+        {{.}}
+      </section>
+    {{ end }}
+  </div>
+{{ end }}
