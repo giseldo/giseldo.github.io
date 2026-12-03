@@ -55,6 +55,12 @@ pygmentsCodefencesGuessSyntax = true
     weight = 1
 
 [[menu.main]]
+    name = "Jogos"
+    url = "/jogos/"
+    identifier = "jogos"
+    weight = 2
+
+[[menu.main]]
     name = "Hashnode (↗)"
     url = "http://giseldo.hashnode.dev/"
     weight = 2

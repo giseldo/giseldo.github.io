@@ -1,6 +1,5 @@
 ---
 title: 'Jogos'
-menus: 'main'
 comments: false
 draft: false
 weight: 2
