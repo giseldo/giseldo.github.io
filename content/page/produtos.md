@@ -65,6 +65,7 @@ toc: true
   - [Studio Markdow - Pomodoro com tarefas](#estudio-markdown)
   - [Conflux - Jogo](#conflux)
   - [Curso Digitação](#curso-digitacao)
+  - [PDF Liberto](#pdf-liberto)
 
 ---
 
@@ -538,3 +539,14 @@ Chatbots com inteligência artificial. Um chatbot que conversa sobre o manual do
 
 ![image](https://github.com/user-attachments/assets/4b0617f7-2d46-4b5a-8db2-4787d4b2a3f5)
 
+---
+
+### PDF Liberto
+
+**Editor de PDF**
+
+- [Link(↗)](https://pdfliberto.vercel.app/pt/)
+
+![image](https://github.com/user-attachments/assets/4b0617f7-2d46-4b5a-8db2-4787d4b2a3f5)
+
+ 
