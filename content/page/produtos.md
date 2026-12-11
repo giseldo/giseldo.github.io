@@ -62,7 +62,7 @@ toc: true
   - [Chronos Task - Um gerenciador de tarefas](#chronostask)
   - [Callio Petts - Converter texto em audio](#calliopetts)
   - [Concentrare - Pomodoro com tarefas](#concentrare)
-  - [Studio Markdow - Pomodoro com tarefas](#estudio-markdown)
+  - [Estudio Markdown - Leitor de Markdown](#estudio-markdown)
   - [Conflux - Jogo](#conflux)
   - [Curso Digitação](#curso-digitacao)
   - [PDF Liberto](#pdf-liberto)
