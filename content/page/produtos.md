@@ -331,7 +331,7 @@ Text Readability Analyzer
 
 **Venda de cursos on-line**
 
-- [Link (↗)](https://skill-up-course-portal.lovable.app/)
+- [Link (↗)](https://neocursos.vercel.app/)
 
 <!-- [Código-fonte (↗)](https://github.com/giseldo/skill-up-course-portal) -->
 
