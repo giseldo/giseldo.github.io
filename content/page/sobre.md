@@ -3,7 +3,7 @@ title: 'Sobre'
 menus: 'main'
 draft: false
 comments: false
-weight: 6
+weight: 5
 ---
 
 # Bem-vindo!
