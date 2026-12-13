@@ -67,7 +67,7 @@ pygmentsCodefencesGuessSyntax = true
     weight = 2
 
 [[menu.main]]
-    name = "Jogos Educacionais"
+    name = "Jogos Educacionais  (↗)"
     url = "/jogos/"
     identifier = "jogos"
     weight = 3
