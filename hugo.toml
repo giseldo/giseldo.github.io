@@ -69,7 +69,6 @@ pygmentsCodefencesGuessSyntax = true
 [[menu.main]]
     name = "Jogos Educacionais (↗)"
     url = "https://giseldo.github.io/jogos/"
-    url = "/jogos/"
     identifier = "jogos"
     weight = 4
 
