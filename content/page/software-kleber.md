@@ -2,7 +2,7 @@
 title: 'Softwares do Kleber'
 comments: false
 menus: 'main'
-weight: 6
+weight: 2
 draft: false
 toc: true
 ---
