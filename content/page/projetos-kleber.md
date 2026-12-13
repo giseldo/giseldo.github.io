@@ -75,6 +75,6 @@ toc: true
 
 - [Link(↗)](https://pdfliberto.vercel.app/pt/)
 
-![image](https://github.com/user-attachments/assets/4b0617f7-2d46-4b5a-8db2-4787d4b2a3f5)
+![image](https://github.com/user-attachments/assets/96fb30fa-500b-40a2-a35e-4ac7c8e52282)
 
  
