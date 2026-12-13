@@ -1,5 +1,5 @@
 ---
-title: 'Projetos do Kleber'
+title: 'Software do Kleber'
 comments: false
 menus: 'main'
 weight: 6
