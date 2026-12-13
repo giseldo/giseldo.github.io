@@ -75,6 +75,11 @@ pygmentsCodefencesGuessSyntax = true
     url = "http://youtube.com/giseldoneo"
     weight = 4
 
+[[menu.main]]
+    name = "NeoCurso IA (↗)"
+    url = "https://neocursoia.vercel.app/"
+    weight = 5
+
 
 [[menu.main]]
     name = "Livros"

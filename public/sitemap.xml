@@ -2,38 +2,173 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/page/jogos/</loc>
+    <loc>https://giseldo.github.io/page/jogos/</loc>
   </url><url>
-    <loc>http://localhost:1313/page/livros/</loc>
+    <loc>https://giseldo.github.io/page/livros/</loc>
   </url><url>
-    <loc>http://localhost:1313/page/pesquisas/</loc>
+    <loc>https://giseldo.github.io/page/pesquisas/</loc>
   </url><url>
-    <loc>http://localhost:1313/page/produtos/</loc>
+    <loc>https://giseldo.github.io/page/produtos/</loc>
   </url><url>
-    <loc>http://localhost:1313/page/podcast/</loc>
+    <loc>https://giseldo.github.io/page/podcast/</loc>
   </url><url>
-    <loc>http://localhost:1313/page/sobre/</loc>
+    <loc>https://giseldo.github.io/page/projetos-kleber/</loc>
   </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://giseldo.github.io/page/sobre/</loc>
+  </url><url>
+    <loc>https://giseldo.github.io/</loc>
+    <lastmod>2026-12-12T08:06:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/agentes/</loc>
+    <lastmod>2026-12-12T08:06:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/</loc>
+    <lastmod>2026-12-12T08:06:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-12-12-noticias-ia-astra-bedrock-pesquisa-molecular/</loc>
+    <lastmod>2026-12-12T08:06:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/intelig%C3%AAncia-artificial/</loc>
+    <lastmod>2026-12-12T08:06:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/not%C3%ADcias/</loc>
+    <lastmod>2026-12-12T08:06:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/openai/</loc>
+    <lastmod>2026-12-12T08:06:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/pesquisa/</loc>
+    <lastmod>2026-12-12T08:06:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/</loc>
+    <lastmod>2026-12-12T08:06:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-12-10-noticias-ia-gemini-pagamentos-tsmc/</loc>
+    <lastmod>2026-12-10T08:33:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/semicondutores/</loc>
+    <lastmod>2026-12-10T08:33:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-12-06-noticias-ia-criptografia-musica-eclipse/</loc>
+    <lastmod>2026-12-06T08:02:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/programa%C3%A7%C3%A3o/</loc>
+    <lastmod>2026-12-06T08:02:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/seguran%C3%A7a/</loc>
+    <lastmod>2026-12-06T08:02:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/governan%C3%A7a/</loc>
+    <lastmod>2026-12-05T08:41:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-12-05-noticias-ia-raciocinio-governanca-seguranca/</loc>
+    <lastmod>2026-12-05T08:41:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/amazon/</loc>
+    <lastmod>2026-12-02T08:36:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-12-02-noticias-ia-ergo-nemotron-computacao-orbital/</loc>
+    <lastmod>2026-12-02T08:36:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/infraestrutura/</loc>
+    <lastmod>2026-12-02T08:36:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/nvidia/</loc>
+    <lastmod>2026-12-02T08:36:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-12-01-noticias-ia-clipstral-seguranca-colaboracao/</loc>
+    <lastmod>2026-12-01T08:36:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/mistral/</loc>
+    <lastmod>2026-12-01T08:36:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/direitos-autorais/</loc>
+    <lastmod>2026-11-30T08:53:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/finan%C3%A7as/</loc>
+    <lastmod>2026-11-30T08:53:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-11-30-noticias-ia-direitos-autorais-confiabilidade-financas/</loc>
+    <lastmod>2026-11-30T08:53:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/educa%C3%A7%C3%A3o/</loc>
+    <lastmod>2026-11-29T08:00:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-11-29-noticias-ia-robotica-clima-engenharia/</loc>
+    <lastmod>2026-11-29T08:00:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/rob%C3%B3tica/</loc>
+    <lastmod>2026-11-29T08:00:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/criptografia/</loc>
+    <lastmod>2026-11-28T08:15:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-11-28-noticias-ia-regulacao-criptografia-infraestrutura/</loc>
+    <lastmod>2026-11-28T08:15:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/automa%C3%A7%C3%A3o/</loc>
+    <lastmod>2026-11-27T08:00:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-11-27-noticias-ia-automacao-financas-cooperacao/</loc>
+    <lastmod>2026-11-27T08:00:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-11-26-noticias-ia-chips-seguranca-chatbots/</loc>
+    <lastmod>2026-11-26T08:00:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/llm/</loc>
+    <lastmod>2026-11-26T08:00:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-11-25-noticias-ia-proteinas-modelos-abertos-inovacao/</loc>
+    <lastmod>2026-11-25T08:00:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/inova%C3%A7%C3%A3o/</loc>
+    <lastmod>2026-11-25T08:00:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-11-24-noticias-ia-gpt-6-2-saude-educacao/</loc>
+    <lastmod>2026-11-24T08:22:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/sa%C3%BAde/</loc>
+    <lastmod>2026-11-24T08:22:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-11-23-noticias-ia-seguranca-agentes-privacidade-perplexidade/</loc>
+    <lastmod>2026-11-23T08:43:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/computa%C3%A7%C3%A3o-em-nuvem/</loc>
+    <lastmod>2026-11-22T08:54:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-11-22-noticias-ia-prova-riemann-infraestrutura-pesquisa/</loc>
+    <lastmod>2026-11-22T08:54:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/matem%C3%A1tica/</loc>
+    <lastmod>2026-11-22T08:54:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/agentes-de-ia/</loc>
+    <lastmod>2026-11-21T08:12:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-11-21-noticias-ia-agentes-seguranca-chatgpt/</loc>
+    <lastmod>2026-11-21T08:12:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/tags/tecnologia/</loc>
+    <lastmod>2026-11-21T08:12:00-03:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/2026-11-20-principais-noticias-inteligencia-artificial/</loc>
+    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://giseldo.github.io/post/neochat-mistral/</loc>
     <lastmod>2026-11-02T21:31:58-03:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/post/</loc>
-    <lastmod>2026-11-02T21:31:58-03:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/post/neochat-mistral/</loc>
-    <lastmod>2026-11-02T21:31:58-03:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/blog/</loc>
+    <loc>https://giseldo.github.io/tags/blog/</loc>
     <lastmod>2026-11-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/post/2026-11-02-primeira-postagem/</loc>
+    <loc>https://giseldo.github.io/post/2026-11-02-primeira-postagem/</loc>
     <lastmod>2026-11-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-11-02T00:00:00+00:00</lastmod>
+    <loc>https://giseldo.github.io/page/acesso-livros/</loc>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://giseldo.github.io/page/admin-livros/</loc>
   </url><url>
-    <loc>http://localhost:1313/page/</loc>
+    <loc>https://giseldo.github.io/categories/</loc>
+  </url><url>
+    <loc>https://giseldo.github.io/page/</loc>
   </url>
 </urlset>

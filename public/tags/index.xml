@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on Giseldo Neo</title>
-		<link>http://localhost:1313/tags/</link>
+		<link>https://giseldo.github.io/tags/</link>
 		<description>Recent content in Tags on Giseldo Neo</description>
 		<generator>Hugo</generator>
 		<language>br</language>
@@ -14,14 +14,196 @@
 		
 		
 		
-			<lastBuildDate>Mon, 02 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 12 Dec 2026 08:06:00 -0300</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://giseldo.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Agentes</title>
+				<link>https://giseldo.github.io/tags/agentes/</link>
+				<pubDate>Sat, 12 Dec 2026 08:06:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/agentes/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Inteligência Artificial</title>
+				<link>https://giseldo.github.io/tags/intelig%C3%AAncia-artificial/</link>
+				<pubDate>Sat, 12 Dec 2026 08:06:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/intelig%C3%AAncia-artificial/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Notícias</title>
+				<link>https://giseldo.github.io/tags/not%C3%ADcias/</link>
+				<pubDate>Sat, 12 Dec 2026 08:06:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/not%C3%ADcias/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>OpenAI</title>
+				<link>https://giseldo.github.io/tags/openai/</link>
+				<pubDate>Sat, 12 Dec 2026 08:06:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/openai/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Pesquisa</title>
+				<link>https://giseldo.github.io/tags/pesquisa/</link>
+				<pubDate>Sat, 12 Dec 2026 08:06:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/pesquisa/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Semicondutores</title>
+				<link>https://giseldo.github.io/tags/semicondutores/</link>
+				<pubDate>Thu, 10 Dec 2026 08:33:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/semicondutores/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Programação</title>
+				<link>https://giseldo.github.io/tags/programa%C3%A7%C3%A3o/</link>
+				<pubDate>Sun, 06 Dec 2026 08:02:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/programa%C3%A7%C3%A3o/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Segurança</title>
+				<link>https://giseldo.github.io/tags/seguran%C3%A7a/</link>
+				<pubDate>Sun, 06 Dec 2026 08:02:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/seguran%C3%A7a/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Governança</title>
+				<link>https://giseldo.github.io/tags/governan%C3%A7a/</link>
+				<pubDate>Sat, 05 Dec 2026 08:41:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/governan%C3%A7a/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Amazon</title>
+				<link>https://giseldo.github.io/tags/amazon/</link>
+				<pubDate>Wed, 02 Dec 2026 08:36:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/amazon/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Infraestrutura</title>
+				<link>https://giseldo.github.io/tags/infraestrutura/</link>
+				<pubDate>Wed, 02 Dec 2026 08:36:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/infraestrutura/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>NVIDIA</title>
+				<link>https://giseldo.github.io/tags/nvidia/</link>
+				<pubDate>Wed, 02 Dec 2026 08:36:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/nvidia/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mistral</title>
+				<link>https://giseldo.github.io/tags/mistral/</link>
+				<pubDate>Tue, 01 Dec 2026 08:36:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/mistral/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Direitos Autorais</title>
+				<link>https://giseldo.github.io/tags/direitos-autorais/</link>
+				<pubDate>Mon, 30 Nov 2026 08:53:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/direitos-autorais/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Finanças</title>
+				<link>https://giseldo.github.io/tags/finan%C3%A7as/</link>
+				<pubDate>Mon, 30 Nov 2026 08:53:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/finan%C3%A7as/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Educação</title>
+				<link>https://giseldo.github.io/tags/educa%C3%A7%C3%A3o/</link>
+				<pubDate>Sun, 29 Nov 2026 08:00:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/educa%C3%A7%C3%A3o/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Robótica</title>
+				<link>https://giseldo.github.io/tags/rob%C3%B3tica/</link>
+				<pubDate>Sun, 29 Nov 2026 08:00:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/rob%C3%B3tica/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Criptografia</title>
+				<link>https://giseldo.github.io/tags/criptografia/</link>
+				<pubDate>Sat, 28 Nov 2026 08:15:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/criptografia/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Automação</title>
+				<link>https://giseldo.github.io/tags/automa%C3%A7%C3%A3o/</link>
+				<pubDate>Fri, 27 Nov 2026 08:00:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/automa%C3%A7%C3%A3o/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>LLM</title>
+				<link>https://giseldo.github.io/tags/llm/</link>
+				<pubDate>Thu, 26 Nov 2026 08:00:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/llm/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Inovação</title>
+				<link>https://giseldo.github.io/tags/inova%C3%A7%C3%A3o/</link>
+				<pubDate>Wed, 25 Nov 2026 08:00:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/inova%C3%A7%C3%A3o/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Saúde</title>
+				<link>https://giseldo.github.io/tags/sa%C3%BAde/</link>
+				<pubDate>Tue, 24 Nov 2026 08:22:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/sa%C3%BAde/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Computação Em Nuvem</title>
+				<link>https://giseldo.github.io/tags/computa%C3%A7%C3%A3o-em-nuvem/</link>
+				<pubDate>Sun, 22 Nov 2026 08:54:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/computa%C3%A7%C3%A3o-em-nuvem/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Matemática</title>
+				<link>https://giseldo.github.io/tags/matem%C3%A1tica/</link>
+				<pubDate>Sun, 22 Nov 2026 08:54:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/matem%C3%A1tica/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Agentes De IA</title>
+				<link>https://giseldo.github.io/tags/agentes-de-ia/</link>
+				<pubDate>Sat, 21 Nov 2026 08:12:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/agentes-de-ia/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Tecnologia</title>
+				<link>https://giseldo.github.io/tags/tecnologia/</link>
+				<pubDate>Sat, 21 Nov 2026 08:12:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/tags/tecnologia/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Blog</title>
-				<link>http://localhost:1313/tags/blog/</link>
+				<link>https://giseldo.github.io/tags/blog/</link>
 				<pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
-				<guid>http://localhost:1313/tags/blog/</guid>
+				<guid>https://giseldo.github.io/tags/blog/</guid>
 				<description></description>
 			</item>
 	</channel>

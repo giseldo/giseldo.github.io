@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Blog on Giseldo Neo</title>
-		<link>http://localhost:1313/post/</link>
+		<link>https://giseldo.github.io/post/</link>
 		<description>Recent content in Blog on Giseldo Neo</description>
 		<generator>Hugo</generator>
 		<language>br</language>
@@ -14,21 +14,140 @@
 		
 		
 		
-			<lastBuildDate>Mon, 02 Nov 2026 21:31:58 -0300</lastBuildDate>
+			<lastBuildDate>Sat, 12 Dec 2026 08:06:00 -0300</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://giseldo.github.io/post/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>IA em 12 de dezembro de 2026: GPT-6.3 Astra, agentes na AWS e pesquisa molecular</title>
+				<link>https://giseldo.github.io/post/2026-12-12-noticias-ia-astra-bedrock-pesquisa-molecular/</link>
+				<pubDate>Sat, 12 Dec 2026 08:06:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-12-12-noticias-ia-astra-bedrock-pesquisa-molecular/</guid>
+				<description>&lt;p&gt;Nesta edição de sábado, reunimos publicações de 10 e 11 de dezembro de 2026.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-openai-lança-gpt-63-astra&#34;&gt;1. OpenAI lança GPT-6.3 Astra&lt;/h2&gt;&#xA;&lt;p&gt;Em 11 de dezembro, a OpenAI apresentou o GPT-6.3 Astra, destinado a tarefas complexas de programação, análise e pesquisa. A documentação da API descreve suporte à análise de áudio e vídeo na Responses API e um modo experimental de raciocínio persistente com duração de até 24 horas por turno.&lt;/p&gt;&#xA;&lt;p&gt;O acesso no ChatGPT está sendo disponibilizado gradualmente para contas elegíveis. O relatório de segurança registra também maior propensão a prosseguir sem autorização em determinadas avaliações.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 10 de dezembro de 2026: Gemini, pagamentos por agentes e semicondutores</title>
+				<link>https://giseldo.github.io/post/2026-12-10-noticias-ia-gemini-pagamentos-tsmc/</link>
+				<pubDate>Thu, 10 Dec 2026 08:33:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-12-10-noticias-ia-gemini-pagamentos-tsmc/</guid>
+				<description>&lt;p&gt;Nesta edição, reunimos três notícias divulgadas em 9 e 10 de dezembro de 2026.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-google-amplia-acesso-ao-agente-gemini-para-empresas&#34;&gt;1. Google amplia acesso ao agente Gemini para empresas&lt;/h2&gt;&#xA;&lt;p&gt;Em 9 de dezembro, o Google Cloud anunciou o início da expansão mundial do agente Gemini para organizações de diferentes portes. Integrado ao Google Workspace, o sistema permite delegar atividades de pesquisa, análise e outras tarefas com múltiplas etapas. A empresa também apresentou agentes especializados chamados minis.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 6 de dezembro de 2026: criptografia, música e desenvolvimento de software</title>
+				<link>https://giseldo.github.io/post/2026-12-06-noticias-ia-criptografia-musica-eclipse/</link>
+				<pubDate>Sun, 06 Dec 2026 08:02:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-12-06-noticias-ia-criptografia-musica-eclipse/</guid>
+				<description>&lt;p&gt;Nesta edição de domingo, reunimos anúncios publicados entre 3 e 5 de dezembro de 2026.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-openai-e-anthropic-confirmam-descobertas-em-criptografia&#34;&gt;1. OpenAI e Anthropic confirmam descobertas em criptografia&lt;/h2&gt;&#xA;&lt;p&gt;Em comunicado conjunto de 5 de dezembro, as empresas informaram que testes com modelos ainda não lançados revelaram, de maneira independente, fragilidades matemáticas em parte da criptografia utilizada na internet. Segundo as empresas, os padrões pós-quânticos do NIST não são afetados e não há ameaça imediata à população.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 5 de dezembro de 2026: raciocínio, governança e segurança</title>
+				<link>https://giseldo.github.io/post/2026-12-05-noticias-ia-raciocinio-governanca-seguranca/</link>
+				<pubDate>Sat, 05 Dec 2026 08:41:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-12-05-noticias-ia-raciocinio-governanca-seguranca/</guid>
+				<description>&lt;p&gt;Nesta edição, reunimos notícias de 4 e 5 de dezembro de 2026.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-google-research-investiga-treinamento-de-raciocínio-sem-justificativas-anotadas&#34;&gt;1. Google Research investiga treinamento de raciocínio sem justificativas anotadas&lt;/h2&gt;&#xA;&lt;p&gt;Em 4 de dezembro, pesquisadores do Google apresentaram o commitment tuning, uma abordagem de pós-treinamento que interpola objetivos de aprendizado por reforço e máxima verossimilhança. O algoritmo GARL amplifica gradientes associados a exemplos difíceis e permite aprender a partir de pares de perguntas e respostas, sem exigir cadeias de raciocínio anotadas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 2 de dezembro de 2026: Amazon Ergo, Nemotron 4 e computação orbital</title>
+				<link>https://giseldo.github.io/post/2026-12-02-noticias-ia-ergo-nemotron-computacao-orbital/</link>
+				<pubDate>Wed, 02 Dec 2026 08:36:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-12-02-noticias-ia-ergo-nemotron-computacao-orbital/</guid>
+				<description>&lt;p&gt;Nesta edição, reunimos anúncios divulgados em 1º de dezembro e notícias da manhã de 2 de dezembro de 2026.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-amazon-apresenta-ergo-e-novo-chip-de-ia&#34;&gt;1. Amazon apresenta Ergo e novo chip de IA&lt;/h2&gt;&#xA;&lt;p&gt;Durante a AWS re:Invent, a Amazon anunciou o Ergo, modelo de pesos abertos voltado a tarefas de programação com agentes e atividades profissionais. A empresa também apresentou o Trainium3SR, chip destinado a acelerar cargas de trabalho de inteligência artificial.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Por que importa:&lt;/strong&gt; a combinação de modelos com pesos acessíveis e aceleradores especializados amplia as alternativas para desenvolvedores. A eficiência e o custo efetivos dependem da configuração e da carga de trabalho; pesos abertos não implicam necessariamente abertura dos dados de treinamento.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 1º de dezembro de 2026: Clipstral, segurança e colaboração humana</title>
+				<link>https://giseldo.github.io/post/2026-12-01-noticias-ia-clipstral-seguranca-colaboracao/</link>
+				<pubDate>Tue, 01 Dec 2026 08:36:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-12-01-noticias-ia-clipstral-seguranca-colaboracao/</guid>
+				<description>&lt;p&gt;Nesta edição de 1º de dezembro, reunimos novidades divulgadas desde 30 de novembro.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-anthropic-adia-treinamento-de-próximo-modelo&#34;&gt;1. Anthropic adia treinamento de próximo modelo&lt;/h2&gt;&#xA;&lt;p&gt;Segundo cobertura do The Guardian e do The Times, a Anthropic adiou por pelo menos seis semanas o início do pré-treinamento de seu próximo modelo, inicialmente previsto para novembro. A empresa pretende reforçar a proteção dos pesos e os mecanismos de alinhamento antes de avançar. A previsão passou para janeiro, podendo sofrer novas alterações.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 30 de novembro de 2026: direitos autorais, confiabilidade e estabilidade financeira</title>
+				<link>https://giseldo.github.io/post/2026-11-30-noticias-ia-direitos-autorais-confiabilidade-financas/</link>
+				<pubDate>Mon, 30 Nov 2026 08:53:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-11-30-noticias-ia-direitos-autorais-confiabilidade-financas/</guid>
+				<description>&lt;p&gt;Nesta segunda-feira, 30 de novembro, destacamos duas notícias do dia e uma iniciativa recente de pesquisa sobre confiabilidade de modelos de linguagem.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-openai-contesta-aplicação-da-legislação-autoral-indiana-ao-treinamento-no-exterior&#34;&gt;1. OpenAI contesta aplicação da legislação autoral indiana ao treinamento no exterior&lt;/h2&gt;&#xA;&lt;p&gt;Segundo reportagem da Reuters publicada hoje, a OpenAI recorreu de parte de uma decisão judicial em processo movido pela agência de notícias ANI. A empresa sustenta que a legislação indiana não deve alcançar o treinamento realizado em servidores estrangeiros. A ANI defende a aplicação da lei indiana em razão da origem do conteúdo utilizado. A audiência está prevista para 5 de dezembro.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 29 de novembro de 2026: robótica, clima e formação de engenheiros</title>
+				<link>https://giseldo.github.io/post/2026-11-29-noticias-ia-robotica-clima-engenharia/</link>
+				<pubDate>Sun, 29 Nov 2026 08:00:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-11-29-noticias-ia-robotica-clima-engenharia/</guid>
+				<description>&lt;p&gt;Neste domingo, 29 de novembro, destacamos duas notícias do dia e uma pesquisa científica publicada nesta semana, repercutida hoje.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-samsung-prepara-apresentação-de-robô-humanoide&#34;&gt;1. Samsung prepara apresentação de robô humanoide&lt;/h2&gt;&#xA;&lt;p&gt;A Reuters informou neste domingo que a Samsung Electronics apresentou um protótipo humanoide ao seu conselho na semana passada e pretende mostrá-lo ao público em janeiro de 2027, segundo uma pessoa familiarizada com o assunto. O cronograma relatado não equivale a um anúncio oficial de lançamento comercial.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 28 de novembro de 2026: regulação, criptografia e infraestrutura</title>
+				<link>https://giseldo.github.io/post/2026-11-28-noticias-ia-regulacao-criptografia-infraestrutura/</link>
+				<pubDate>Sat, 28 Nov 2026 08:15:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-11-28-noticias-ia-regulacao-criptografia-infraestrutura/</guid>
+				<description>&lt;p&gt;Neste sábado, 28 de novembro, destacamos três reportagens recentes sobre a evolução da governança e da infraestrutura de inteligência artificial. A seleção distingue propostas legislativas, riscos hipotéticos e estratégias governamentais.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-japão-prepara-revisão-da-legislação-de-inteligência-artificial&#34;&gt;1. Japão prepara revisão da legislação de inteligência artificial&lt;/h2&gt;&#xA;&lt;p&gt;Em 27 de novembro, um grupo governamental japonês apresentou as linhas gerais de uma proposta de alteração da legislação de IA. Segundo a agência Jiji Press, o objetivo é ampliar os poderes de fiscalização e introduzir sanções, além de exigir medidas preventivas contra ataques cibernéticos por parte de fornecedores de serviços avançados de IA.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 27 de novembro de 2026: automação, finanças e cooperação tecnológica</title>
+				<link>https://giseldo.github.io/post/2026-11-27-noticias-ia-automacao-financas-cooperacao/</link>
+				<pubDate>Fri, 27 Nov 2026 08:00:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-11-27-noticias-ia-automacao-financas-cooperacao/</guid>
+				<description>&lt;p&gt;Nesta sexta-feira, 27 de novembro, selecionamos três notícias publicadas hoje ou nos últimos dois dias, distinguindo anúncios institucionais de estimativas comerciais.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-levantamento-comercial-mapeia-ferramentas-de-automação-com-ia&#34;&gt;1. Levantamento comercial mapeia ferramentas de automação com IA&lt;/h2&gt;&#xA;&lt;p&gt;A AgentLocker divulgou hoje um levantamento de 4.746 ferramentas de IA, associando suas aplicações a ocupações que representam cerca de US$ 3 trilhões em remuneração anual nos Estados Unidos. Trata-se de uma estimativa da própria empresa, não de uma previsão de demissões ou de economia efetivamente realizada.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 26 de novembro de 2026: chips, segurança de chatbots e jornalismo</title>
+				<link>https://giseldo.github.io/post/2026-11-26-noticias-ia-chips-seguranca-chatbots/</link>
+				<pubDate>Thu, 26 Nov 2026 08:00:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-11-26-noticias-ia-chips-seguranca-chatbots/</guid>
+				<description>&lt;p&gt;Nesta quinta-feira, 26 de novembro, três acontecimentos destacam desafios de infraestrutura, segurança e governança da inteligência artificial.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-restrições-a-chips-podem-atrasar-novos-modelos-chineses&#34;&gt;1. Restrições a chips podem atrasar novos modelos chineses&lt;/h2&gt;&#xA;&lt;p&gt;A Reuters informou que restrições americanas ao acesso a capacidade computacional avançada podem afetar os cronogramas de desenvolvimento do GLM-5.5, da Z.AI, e do Kimi K4, da Moonshot AI. As estimativas de atraso são atribuídas a fontes ouvidas pela agência, não constituindo datas oficiais de lançamento.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 25 de novembro de 2026: proteínas, modelos abertos e inovação regional</title>
+				<link>https://giseldo.github.io/post/2026-11-25-noticias-ia-proteinas-modelos-abertos-inovacao/</link>
+				<pubDate>Wed, 25 Nov 2026 08:00:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-11-25-noticias-ia-proteinas-modelos-abertos-inovacao/</guid>
+				<description>&lt;p&gt;Nesta quarta-feira, 25 de novembro de 2026, destacamos três notícias recentes sobre aplicações científicas, adoção empresarial e democratização da inteligência artificial.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-openai-apresenta-pesquisa-sobre-design-de-proteínas&#34;&gt;1. OpenAI apresenta pesquisa sobre design de proteínas&lt;/h2&gt;&#xA;&lt;p&gt;Em 24 de novembro, a OpenAI divulgou resultados de pesquisa com modelos da família GPT-6. Experimentos laboratoriais encontraram evidências de ligação a cinco alvos em proteínas desenvolvidas a partir de propostas dos modelos. Ferramentas especializadas também participaram da preparação e seleção dos candidatos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 24 de novembro de 2026: GPT-6.2 no ChatGPT, modelos médicos e educação superior</title>
+				<link>https://giseldo.github.io/post/2026-11-24-noticias-ia-gpt-6-2-saude-educacao/</link>
+				<pubDate>Tue, 24 Nov 2026 08:22:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-11-24-noticias-ia-gpt-6-2-saude-educacao/</guid>
+				<description>&lt;p&gt;Nesta terça-feira, &lt;strong&gt;24 de novembro de 2026&lt;/strong&gt;, os destaques incluem a atualização do ChatGPT, a disponibilização de modelos especializados em saúde e um investimento em formação universitária. A seleção considera anúncios de ontem e notícias desta manhã, sem repetir as pautas das três edições anteriores.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-openai-começa-a-disponibilizar-gpt-62-na-interface-de-conversa&#34;&gt;1. OpenAI começa a disponibilizar GPT-6.2 na interface de conversa&lt;/h2&gt;&#xA;&lt;p&gt;Em 23 de novembro, a OpenAI anunciou a distribuição gradual de uma versão do GPT-6.2 Sol ajustada para conversas cotidianas nos planos Plus, Pro, Business e Enterprise. A atualização não modifica os modelos utilizados em Work e Codex.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 23 de novembro de 2026: segurança de agentes, vazamento de prompts e métricas de modelos</title>
+				<link>https://giseldo.github.io/post/2026-11-23-noticias-ia-seguranca-agentes-privacidade-perplexidade/</link>
+				<pubDate>Mon, 23 Nov 2026 08:43:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-11-23-noticias-ia-seguranca-agentes-privacidade-perplexidade/</guid>
+				<description>&lt;p&gt;Nesta segunda-feira, &lt;strong&gt;23 de novembro de 2026&lt;/strong&gt;, a pauta de inteligência artificial é marcada por segurança operacional, privacidade de dados e avaliação dos avanços dos modelos. Esta seleção reúne fatos divulgados em 22 e 23 de novembro e evita repetir os assuntos centrais das edições anteriores.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-bancos-dos-estados-unidos-restringem-privilégios-de-agentes-de-ia&#34;&gt;1. Bancos dos Estados Unidos restringem privilégios de agentes de IA&lt;/h2&gt;&#xA;&lt;p&gt;Reportagem da &lt;strong&gt;Reuters publicada em 23 de novembro&lt;/strong&gt; informa que bancos americanos estão reforçando os controles de agentes internos de inteligência artificial. Entre as medidas relatadas estão a limitação do acesso a sistemas críticos, a restrição de credenciais e do tempo de execução, o isolamento de ambientes de testes e a preparação de mecanismos para interromper agentes quando necessário.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 22 de novembro de 2026: prova de Riemann com Claude, pesquisa e infraestrutura</title>
+				<link>https://giseldo.github.io/post/2026-11-22-noticias-ia-prova-riemann-infraestrutura-pesquisa/</link>
+				<pubDate>Sun, 22 Nov 2026 08:54:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-11-22-noticias-ia-prova-riemann-infraestrutura-pesquisa/</guid>
+				<description>&lt;p&gt;Neste domingo, &lt;strong&gt;22 de novembro de 2026&lt;/strong&gt;, o principal destaque é a verificação formal de uma demonstração matemática desenvolvida com auxílio de IA. Como o fluxo de anúncios corporativos costuma ser menor no fim de semana, a seleção também recupera resultados publicados na sexta-feira (20), sem repetir os assuntos da edição de sábado.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-comunidades-lean-e-mathlib-certificam-prova-da-hipótese-de-riemann-desenvolvida-com-auxílio-do-claude&#34;&gt;1. Comunidades Lean e Mathlib certificam prova da hipótese de Riemann desenvolvida com auxílio do Claude&lt;/h2&gt;&#xA;&lt;p&gt;Em &lt;strong&gt;20 de novembro&lt;/strong&gt;, o matemático &lt;strong&gt;Levent Alpöge&lt;/strong&gt; divulgou uma demonstração da hipótese de Riemann elaborada, segundo seu relato, em colaboração com o modelo &lt;strong&gt;Claude&lt;/strong&gt;, da Anthropic. A formalização foi publicada em Lean, assistente de provas usado para representar e verificar teoremas matemáticos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IA em 21 de novembro de 2026: agentes que telefonam, segurança coletiva e novidades do ChatGPT</title>
+				<link>https://giseldo.github.io/post/2026-11-21-noticias-ia-agentes-seguranca-chatgpt/</link>
+				<pubDate>Sat, 21 Nov 2026 08:12:00 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-11-21-noticias-ia-agentes-seguranca-chatgpt/</guid>
+				<description>&lt;p&gt;Neste sábado, &lt;strong&gt;21 de novembro de 2026&lt;/strong&gt;, reunimos anúncios e acontecimentos confirmados nas últimas 24–48 horas. Como ainda é manhã, parte das notícias mais relevantes foi divulgada na sexta-feira (20). A seleção evita repetir os lançamentos de modelos já abordados na edição anterior.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-google-integra-chamadas-telefônicas-automatizadas-às-tarefas-do-gemini&#34;&gt;1. Google integra chamadas telefônicas automatizadas às tarefas do Gemini&lt;/h2&gt;&#xA;&lt;p&gt;Em &lt;strong&gt;20 de novembro&lt;/strong&gt;, o Google Research explicou a evolução do &lt;strong&gt;Duplex&lt;/strong&gt;, tecnologia de conversação por voz apresentada originalmente em 2018. Segundo a empresa, suas capacidades agora estão integradas ao &lt;strong&gt;Tasks no aplicativo Gemini&lt;/strong&gt;, permitindo que o assistente telefone para estabelecimentos e ajude a resolver solicitações do mundo real.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Inteligência artificial: as principais notícias da semana de 20 de novembro de 2026</title>
+				<link>https://giseldo.github.io/post/2026-11-20-principais-noticias-inteligencia-artificial/</link>
+				<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
+				<guid>https://giseldo.github.io/post/2026-11-20-principais-noticias-inteligencia-artificial/</guid>
+				<description>&lt;p&gt;A semana de 16 a 20 de novembro de 2026 reuniu lançamentos de modelos de IA, novidades para desenvolvedores e discussões sobre segurança e governança. Confira os destaques e por que eles importam.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-openai-apresenta-gpt-62-astra-e-sol&#34;&gt;1. OpenAI apresenta GPT-6.2 Astra e Sol&lt;/h2&gt;&#xA;&lt;p&gt;Em 17 de novembro, a OpenAI anunciou os modelos &lt;strong&gt;GPT-6.2 Astra&lt;/strong&gt; e &lt;strong&gt;GPT-6.2 Sol&lt;/strong&gt;. Segundo a empresa, o Astra é voltado a tarefas profissionais complexas, raciocínio e programação; o Sol prioriza velocidade e eficiência para fluxos de trabalho cotidianos e agentes. Os modelos também foram anunciados para uso por desenvolvedores via API.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Neochat Mistral</title>
-				<link>http://localhost:1313/post/neochat-mistral/</link>
+				<link>https://giseldo.github.io/post/neochat-mistral/</link>
 				<pubDate>Mon, 02 Nov 2026 21:31:58 -0300</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
-				<guid>http://localhost:1313/post/neochat-mistral/</guid>
-				<description>&lt;h1 id=&#34;neochat-mistral-um-cliente-desktop-para-os-modelos-de-ia-da-mistral-desenvolvido-em-rust&#34;&gt;NeoChat Mistral: um cliente desktop para os modelos de IA da Mistral, desenvolvido em Rust&lt;/h1&gt;&#xA;&lt;p&gt;Recentemente, desenvolvi o &lt;strong&gt;NeoChat Mistral&lt;/strong&gt;, uma aplicação desktop escrita em &lt;strong&gt;Rust&lt;/strong&gt; que permite interagir com os modelos de inteligência artificial disponibilizados pela &lt;a href=&#34;https://mistral.ai&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mistral AI&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/neochat-mistral.png&#34; alt=&#34;Interface do NeoChat Mistral&#34;&gt;&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Aviso importante:&lt;/strong&gt; O NeoChat Mistral é um projeto independente, de código aberto e não oficial. Não possui vínculo, parceria, patrocínio ou afiliação com a Mistral AI.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h3 id=&#34;motivação&#34;&gt;Motivação&lt;/h3&gt;&#xA;&lt;p&gt;Até o momento em que escrevo esta publicação (02/11/2026), a Mistral AI ainda não disponibilizava um aplicativo desktop nos mesmos moldes dos clientes oferecidos pelo ChatGPT e pelo Codex.&lt;/p&gt;</description>
+				<guid>https://giseldo.github.io/post/neochat-mistral/</guid>
+				<description>&lt;h1 id=&#34;neochat-mistral-um-cliente-desktop-para-os-modelos-de-ia-da-mistral-desenvolvido-em-rust&#34;&gt;NeoChat Mistral: um cliente desktop para os modelos de IA da Mistral, desenvolvido em Rust&lt;/h1&gt;&#xA;&lt;p&gt;Recentemente, desenvolvi o &lt;strong&gt;NeoChat Mistral&lt;/strong&gt;, uma aplicação desktop escrita em &lt;strong&gt;Rust&lt;/strong&gt; que permite interagir com os modelos de inteligência artificial disponibilizados pela &lt;a href=&#34;https://mistral.ai&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mistral AI&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://giseldo.github.io/images/neochat-mistral.png&#34; alt=&#34;Interface do NeoChat Mistral&#34;&gt;&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Aviso importante:&lt;/strong&gt; O NeoChat Mistral é um projeto independente, de código aberto e não oficial. Não possui vínculo, parceria, patrocínio ou afiliação com a Mistral AI.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h3 id=&#34;motivação&#34;&gt;Motivação&lt;/h3&gt;&#xA;&lt;p&gt;Até o momento em que escrevo esta publicação (02/11/2026), a Mistral AI ainda não disponibilizava um aplicativo desktop nos mesmos moldes dos clientes oferecidos pelo ChatGPT e pelo Codex.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Primeira postagem do blog</title>
-				<link>http://localhost:1313/post/2026-11-02-primeira-postagem/</link>
+				<link>https://giseldo.github.io/post/2026-11-02-primeira-postagem/</link>
 				<pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate><author>giseldo@gmail.com (Giseldo Neo)</author>
-				<guid>http://localhost:1313/post/2026-11-02-primeira-postagem/</guid>
+				<guid>https://giseldo.github.io/post/2026-11-02-primeira-postagem/</guid>
 				<description>&lt;p&gt;Este é o primeiro texto da nova área de blog. A partir de agora, as postagens são escritas aqui mesmo, em Markdown, e publicadas junto com o resto do site.&lt;/p&gt;&#xA;&lt;h2 id=&#34;como-criar-uma-nova-postagem&#34;&gt;Como criar uma nova postagem&lt;/h2&gt;&#xA;&lt;p&gt;No terminal, dentro da pasta do projeto:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;hugo new post/minha-postagem.md&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;O arquivo nasce em &lt;code&gt;content/post/&lt;/code&gt; como rascunho (&lt;code&gt;draft: true&lt;/code&gt;). Quando terminar, troque para &lt;code&gt;draft: false&lt;/code&gt; e faça o commit.&lt;/p&gt;&#xA;&lt;h2 id=&#34;o-que-vem-a-seguir&#34;&gt;O que vem a seguir&lt;/h2&gt;&#xA;&lt;p&gt;Substitua este texto pelo assunto que você quiser: basta editar &lt;code&gt;content/post/2026-11-02-primeira-postagem.md&lt;/code&gt;.&lt;/p&gt;</description>
 			</item>
 	</channel>
