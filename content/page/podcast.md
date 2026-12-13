@@ -2,7 +2,7 @@
 title: 'Podcast'
 comments: false
 menus: 'main'
-weight: 5
+weight: 4
 draft: false
 ---
 ## GCI Podcast
