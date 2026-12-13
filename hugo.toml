@@ -64,19 +64,20 @@ pygmentsCodefencesGuessSyntax = true
     name = "Curso IA (↗)"
     identifier = "Cuso de IA"
     url = "https://neocursoia.vercel.app/"
-    weight = 2
+    weight = 3
 
 [[menu.main]]
-    name = "Jogos Educacionais  (↗)"
+    name = "Jogos Educacionais (↗)"
+    url = "https://giseldo.github.io/jogos/"
     url = "/jogos/"
     identifier = "jogos"
-    weight = 3
+    weight = 4
 
 [[menu.main]]
     name = "Youtube (↗)"
     identifier = "youtube"
     url = "http://youtube.com/giseldoneo"
-    weight = 4
+    weight = 5
 
 #[[menu.main]]
 #    name = "Blog no Hashnode (↗)"
