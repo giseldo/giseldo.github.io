@@ -55,34 +55,39 @@ pygmentsCodefencesGuessSyntax = true
     weight = 1
 
 [[menu.main]]
-    name = "Jogos"
+    name = "Livros LIAV (↗)"
+    identifier = "livros"
+    url = "https://giseldo.github.io/books/"
+    weight = 2
+
+[[menu.main]]
+    name = "Curso IA (↗)"
+    identifier = "Cuso de IA"
+    url = "https://neocursoia.vercel.app/"
+    weight = 2
+
+[[menu.main]]
+    name = "Jogos Educacionais"
     url = "/jogos/"
     identifier = "jogos"
-    weight = 2
-
-[[menu.main]]
-    name = "Hashnode (↗)"
-    url = "http://giseldo.hashnode.dev/"
-    weight = 2
-
-[[menu.main]]
-    name = "Cursos (↗)"
-    url = "http://giseldo.github.io/cursos/"
     weight = 3
 
 [[menu.main]]
     name = "Youtube (↗)"
+    identifier = "youtube"
     url = "http://youtube.com/giseldoneo"
     weight = 4
 
-[[menu.main]]
-    name = "NeoCurso IA (↗)"
-    url = "https://neocursoia.vercel.app/"
-    weight = 5
+#[[menu.main]]
+#    name = "Blog no Hashnode (↗)"
+#    url = "http://giseldo.hashnode.dev/"
+#    weight = 4
+
+#[[menu.main]]
+#    name = "Cursos (↗)"
+#    url = "http://giseldo.github.io/cursos/"
+#   weight = 3
 
 
-[[menu.main]]
-    name = "Livros"
-    identifier = "livros"
-    url = "https://giseldo.github.io/books/"
-    weight = 2
+
+
