@@ -1,5 +1,7 @@
 {{ define "main" }}
 <div class="content container">
+  {{ partial "toc.html" . }}
+  <div class="single-main">
   <article class="prose">
     {{ .Content }}
 
@@ -92,5 +94,6 @@
       </div>
     {{ end }}
   {{ end }}
+  </div>
 </div>
 {{ end }}

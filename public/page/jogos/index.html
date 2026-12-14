@@ -2,7 +2,7 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR" class="no-js" itemscope itemtype="http://schema.org/WebPage">
-  <head>
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     
 
   <meta charset="utf-8" />
@@ -23,6 +23,9 @@
         theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       }
       d.setAttribute('data-theme', theme);
+      var collapsed = null;
+      try { collapsed = localStorage.getItem('painel-recolhido'); } catch (e) {}
+      if (collapsed === '1') d.classList.add('sidebar-collapsed');
     })();
   </script>
 
@@ -83,14 +86,14 @@ Cat Runner
     "@type": "WebSite",
     "name": "Giseldo Neo",
     
-    "url": "https:\/\/giseldo.github.io\/"
+    "url": "http:\/\/localhost:1313\/"
 }
 </script><script type="application/ld+json">
 {
   "@context": "http://schema.org",
   "@type": "Organization",
   "name": "",
-  "url": "https:\/\/giseldo.github.io\/"
+  "url": "http:\/\/localhost:1313\/"
   
   
   
@@ -105,14 +108,14 @@ Cat Runner
         "@type": "ListItem",
         "position": 1,
         "item": {
-          "@id": "https:\/\/giseldo.github.io\/",
+          "@id": "http:\/\/localhost:1313\/",
           "name": "home"
         }
     },{
         "@type": "ListItem",
         "position": 3,
         "item": {
-          "@id": "https:\/\/giseldo.github.io\/page\/jogos\/",
+          "@id": "http:\/\/localhost:1313\/page\/jogos\/",
           "name": "Jogos"
         }
     }]
@@ -130,15 +133,15 @@ Cat Runner
   "wordCount":  33 ,
   "datePublished" : "0001-01-01T00:00:00\u002b00:00",
   "dateModified" : "0001-01-01T00:00:00\u002b00:00",
-  "image" : "https:\/\/giseldo.github.io\/",
+  "image" : "http:\/\/localhost:1313\/",
   "keywords" : [ "" ],
-  "mainEntityOfPage" : "https:\/\/giseldo.github.io\/page\/jogos\/",
+  "mainEntityOfPage" : "http:\/\/localhost:1313\/page\/jogos\/",
   "publisher" : {
     "@type": "Organization",
-    "name" : "https:\/\/giseldo.github.io\/",
+    "name" : "http:\/\/localhost:1313\/",
     "logo" : {
         "@type" : "ImageObject",
-        "url" : "https:\/\/giseldo.github.io\/",
+        "url" : "http:\/\/localhost:1313\/",
         "height" :  60 ,
         "width" :  60
     }
@@ -194,7 +197,7 @@ Cat Runner
     
   
 ">
-<meta property="og:url" content="https://giseldo.github.io/page/jogos/" />
+<meta property="og:url" content="http://localhost:1313/page/jogos/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Giseldo Neo" />
 
@@ -224,9 +227,9 @@ Space …">
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@giseldoneo" />
   <meta name="twitter:creator" content="@giseldoneo" />
-  <link href='https://giseldo.github.io/img/favicon.ico' rel='icon' type='image/x-icon'/>
+  <link href='http://localhost:1313/img/favicon.ico' rel='icon' type='image/x-icon'/>
   <meta name="generator" content="Hugo 0.169.0">
-  <link rel="alternate" href="https://giseldo.github.io/index.xml" type="application/rss+xml" title="Giseldo Neo">
+  <link rel="alternate" href="http://localhost:1313/index.xml" type="application/rss+xml" title="Giseldo Neo">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -234,39 +237,27 @@ Space …">
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.5.0/css/all.css" integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe.min.css" integrity="sha384-h/L2W9KefUClHWaty3SLE5F/qvc4djlyR4qY3NUV5HGQBBW7stbcfff1+I/vmsHh" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/default-skin/default-skin.min.css" integrity="sha384-iD0dNku6PYSIQLyfTOpB06F2KCZJAKLOThS5HRe8b3ibhdEQ6eKsFf/EeFxdOt5R" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://giseldo.github.io/css/vibe-tokens.css" />
-  <link rel="stylesheet" href="https://giseldo.github.io/css/vibe.css" />
+  <link rel="stylesheet" href="http://localhost:1313/css/vibe-tokens.css" />
+  <link rel="stylesheet" href="http://localhost:1313/css/vibe.css" />
 
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-GFJR491N4J"></script>
-      <script>
-        var doNotTrack = false;
-        if ( true ) {
-          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
-          var doNotTrack = (dnt == "1" || dnt == "yes");
-        }
-        if (!doNotTrack) {
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-GFJR491N4J');
-        }
-      </script>
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
     <div class="app">
       <aside class="sidebar" id="barra-lateral" aria-label="Barra lateral">
   <div class="sidebar-top">
-    <a class="brand" href="https://giseldo.github.io/">
-      <img class="brand-mark" src="https://giseldo.github.io/img/avatar-icon.png" alt="" width="28" height="28">
+    <a class="brand" href="http://localhost:1313/">
+      <img class="brand-mark" src="http://localhost:1313/img/avatar-icon.png" alt="" width="28" height="28">
       <span class="brand-name">Giseldo Neo</span>
     </a>
+    <button type="button" class="icon-btn sidebar-collapse" data-sidebar-toggle aria-controls="barra-lateral" aria-expanded="true" aria-label="Recolher painel esquerdo"><svg class="icon icon-panel-left" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg>
+</button>
     <button type="button" class="icon-btn sidebar-close" data-nav-close aria-label="Fechar menu"><svg class="icon icon-close" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg>
 </button>
   </div>
 
   <nav class="sidebar-nav" aria-label="Principal">
-    <a class="menu-item" href="https://giseldo.github.io/">
+    <a class="menu-item" href="http://localhost:1313/">
       <svg class="icon icon-home" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
 <span>Início</span>
     </a>
@@ -368,10 +359,12 @@ Space …">
 <div class="scrim" data-nav-close></div>
 
       <div class="app-main">
+        <button type="button" class="icon-btn sidebar-expand" data-sidebar-toggle aria-controls="barra-lateral" aria-expanded="false" aria-label="Expandir painel esquerdo"><svg class="icon icon-panel-left" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg>
+</button>
         <div class="topbar">
   <button type="button" class="icon-btn" data-nav-open aria-controls="barra-lateral" aria-expanded="false" aria-label="Abrir menu"><svg class="icon icon-menu" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
 </button>
-  <a class="brand" href="https://giseldo.github.io/">
+  <a class="brand" href="http://localhost:1313/">
     <span class="brand-name">Giseldo Neo</span>
   </a>
 </div>
@@ -394,7 +387,7 @@ Space …">
 <h2 id="space-invaders-clone-v1">Space Invaders Clone v1</h2>
 <p><a href="https://giseldo.github.io/jogo_space_invaders_v1/" target="_blank" rel="noopener">Space Invaders Clone v1 (↗)</a></p>
 
-<link rel="stylesheet" href="https://giseldo.github.io/css/hugo-easy-gallery.css" />
+<link rel="stylesheet" href="http://localhost:1313/css/hugo-easy-gallery.css" />
 <div class="box" style="max-width:75%">
   <figure  itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
     <div class="img">
@@ -524,11 +517,11 @@ Space …">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous" onload="renderMathInElement(document.body);"></script>
 <script src="https://code.jquery.com/jquery-3.7.0.slim.min.js" integrity="sha384-w5y/xIeYixWvfM+A1cEbmHPURnvyqmVg5eVENruEdDjcyRLUSNej7512JQGspFUr" crossorigin="anonymous"></script>
 
-<script src="https://giseldo.github.io/js/vibe.js"></script>
-<script src="https://giseldo.github.io/js/highlight.min.js"></script>
+<script src="http://localhost:1313/js/vibe.js"></script>
+<script src="http://localhost:1313/js/highlight.min.js"></script>
 <script> hljs.initHighlightingOnLoad(); </script><script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe.min.js" integrity="sha384-QELNnmcmU8IR9ZAykt67vGr9/rZJdHbiWi64V88fCPaOohUlHCqUD/unNN0BXSqy" crossorigin="anonymous"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.2/photoswipe-ui-default.min.js" integrity="sha384-m67o7SkQ1ALzKZIFh4CiTA8tmadaujiTa9Vu+nqPSwDOqHrDmxLezTdFln8077+q" crossorigin="anonymous"></script>
-<script src="https://giseldo.github.io/js/load-photoswipe.js"></script>
+<script src="http://localhost:1313/js/load-photoswipe.js"></script>
 
 
     

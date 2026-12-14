@@ -85,5 +85,95 @@
 
   window.addEventListener('resize', function () {
     if (window.innerWidth >= 768 && root.classList.contains('nav-open')) setNav(false);
+    syncSidebarInert();
   });
+
+  /* ---------- Painel esquerdo colapsável (desktop) ---------- */
+  var sidebar = document.querySelector('.sidebar');
+  var collapseButton = document.querySelector('.sidebar-collapse');
+  var expandButton = document.querySelector('.sidebar-expand');
+
+  function isDesktop() {
+    return window.innerWidth >= 768;
+  }
+
+  function syncSidebarInert() {
+    if (!sidebar) return;
+    var shouldInert = isDesktop() && root.classList.contains('sidebar-collapsed');
+    if (shouldInert) sidebar.setAttribute('inert', '');
+    else sidebar.removeAttribute('inert');
+  }
+
+  function setSidebarCollapsed(collapsed, remember) {
+    root.classList.toggle('sidebar-collapsed', collapsed);
+    var toggles = document.querySelectorAll('[data-sidebar-toggle]');
+    for (var i = 0; i < toggles.length; i++) {
+      toggles[i].setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+    }
+    syncSidebarInert();
+    if (remember) {
+      try { localStorage.setItem('painel-recolhido', collapsed ? '1' : '0'); } catch (e) { /* ignora */ }
+    }
+  }
+
+  document.addEventListener('click', function (event) {
+    var toggle = event.target.closest('[data-sidebar-toggle]');
+    if (!toggle) return;
+    var nextCollapsed = !root.classList.contains('sidebar-collapsed');
+    setSidebarCollapsed(nextCollapsed, true);
+    if (nextCollapsed && expandButton && expandButton.focus) expandButton.focus();
+    else if (!nextCollapsed && collapseButton && collapseButton.focus) collapseButton.focus();
+  });
+
+  setSidebarCollapsed(root.classList.contains('sidebar-collapsed'), false);
+
+  /* ---------- Tópicos da página (scrollspy) ---------- */
+  var tocNav = document.getElementById('TableOfContents');
+  if (tocNav) {
+    var tocLinks = tocNav.querySelectorAll('a[href^="#"]');
+    var targets = [];
+    for (var j = 0; j < tocLinks.length; j++) {
+      var hash = tocLinks[j].getAttribute('href').slice(1);
+      var target = hash ? document.getElementById(decodeURIComponent(hash)) : null;
+      if (target) {
+        if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+        targets.push({ link: tocLinks[j], el: target });
+      }
+    }
+
+    if (targets.length) {
+      if (window.CSS && CSS.supports && CSS.supports('scroll-target-group: auto')) {
+        var syncAriaCurrent = function () {
+          var current = tocNav.querySelector('a:target-current');
+          for (var k = 0; k < tocLinks.length; k++) {
+            tocLinks[k].setAttribute('aria-current', tocLinks[k] === current ? 'true' : 'false');
+          }
+        };
+        syncAriaCurrent();
+        document.addEventListener('scrollend', syncAriaCurrent);
+        window.addEventListener('hashchange', syncAriaCurrent);
+      } else if ('IntersectionObserver' in window) {
+        var setActiveLink = function (activeLink) {
+          for (var k = 0; k < tocLinks.length; k++) {
+            var isActive = tocLinks[k] === activeLink;
+            tocLinks[k].classList.toggle('target-current', isActive);
+            tocLinks[k].setAttribute('aria-current', isActive ? 'true' : 'false');
+          }
+        };
+        var observer = new IntersectionObserver(function (entries) {
+          for (var k = 0; k < entries.length; k++) {
+            if (entries[k].isIntersecting) {
+              for (var m = 0; m < targets.length; m++) {
+                if (targets[m].el === entries[k].target) {
+                  setActiveLink(targets[m].link);
+                  break;
+                }
+              }
+            }
+          }
+        }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
+        for (var k = 0; k < targets.length; k++) observer.observe(targets[k].el);
+      }
+    }
+  }
 })();

@@ -41,6 +41,9 @@
         theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       }
       d.setAttribute('data-theme', theme);
+      var collapsed = null;
+      try { collapsed = localStorage.getItem('painel-recolhido'); } catch (e) {}
+      if (collapsed === '1') d.classList.add('sidebar-collapsed');
     })();
   </script>
 

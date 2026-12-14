@@ -12,6 +12,7 @@
     <div class="app">
       {{ partial "nav.html" . }}
       <div class="app-main">
+        <button type="button" class="icon-btn sidebar-expand" data-sidebar-toggle aria-controls="barra-lateral" aria-expanded="false" aria-label="Expandir painel esquerdo">{{ partial "icon.html" "panel-left" }}</button>
         {{ partial "topbar.html" . }}
         <main id="conteudo" class="main" tabindex="-1">
           {{ block "header" . }}{{ partial "header.html" . }}{{ end }}

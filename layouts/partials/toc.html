@@ -1,0 +1,7 @@
+{{- $toc := .TableOfContents -}}
+{{- if and $toc (in $toc "<a ") -}}
+<aside class="toc-panel" aria-labelledby="toc-heading">
+  <p class="toc-title" id="toc-heading">Nesta página</p>
+  {{ $toc }}
+</aside>
+{{- end -}}
