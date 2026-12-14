@@ -55,7 +55,14 @@ toc: true
 <!-- [Neo Sistema Especialista - Um simples Sistema Especialista (streamlit)](#neo-sistema-especialista) -->
 <!-- [Neo Story Point - Estimador de Story Points com Inteligência Artificial](#neo-story-point) -->
 
-### Neochatdesktop
+
+### Neochat Desktop Mistral
+
+**Um Workspace de IA para conversar com Mistral em RUST**
+
+---
+
+### Neochat Desktop
 
 **Um Workspace de IA para conversar com Mistral, Groq e Deepssek em uma aplicação desktop**
 
@@ -65,7 +72,7 @@ toc: true
 
 ---
 
-### Neoreview
+### Neo Review
 
 **Sistema para revisões sistemáticas**
 
@@ -95,7 +102,7 @@ toc: true
 
 ---
 
-### Neomindmap
+### Neo Mindmap
 
 **Criador de mapas mentais**
 
@@ -105,7 +112,7 @@ toc: true
 
 ---
 
-### NeoMermaid 
+### Neo Mermaid 
 
 **Um simples editor de Mermaid**
 
@@ -119,7 +126,7 @@ toc: true
 
 ---
 
-### Neoqrcode
+### Neo QRcode
 
 **Gerador de QRCODE**
 
@@ -131,7 +138,7 @@ toc: true
 
 ---
 
-### NeoScholarSearch
+### Neo Scholar Search
 
 **Um busca de artigos no Semantic Scholar**
 
@@ -145,7 +152,7 @@ toc: true
 
 ---
 
-### NeoSistemaEspecialista 
+### Neo Sistema Especialista 
 
 **Um criador de sistemas especialistas** 
 
@@ -161,7 +168,7 @@ toc: true
 
 ---
 
-### NeoGeradorQuestoes 
+### Neo Gerador Questoes 
 
 **Um Gerador de Questões com Inteligência Artificial**
 
@@ -175,7 +182,7 @@ toc: true
 
 ---
 
-### NeoMarkdow 
+### Neo Markdow 
 
 **Um Editor markdown com Inteligência Artificial**
 
@@ -191,7 +198,7 @@ toc: true
 
 ---
 
-### NeoKanbamPomodoro
+### Neo Kanbam Pomodoro
 
 **Um Kambam com Pomodoro**
 
@@ -205,7 +212,7 @@ toc: true
 
 ---
 
-### NeoAIMLEditor
+### Neo AIML Editor
 
 **Cria Chatbots com AIML**
 
@@ -219,7 +226,7 @@ toc: true
 
 ---
 
-### NeoDeteccaoFraude 
+### Neo Detector de Fraude 
 
 **Detecção de fraudes em contratos com IA (beta)**
 
@@ -233,7 +240,7 @@ toc: true
 
 ---
 
-### NeoBPMNEditorIO 
+### Neo BPMN Editor IO 
 
 **Crie diagramas BPMN conversando com BPMN.io**
 
@@ -245,7 +252,7 @@ toc: true
 
 ---
 
-### NeoBPMNEditor
+### Neo BPMN Editor
 
 **Um simples modelador visual de BPMN**
 
@@ -257,7 +264,7 @@ toc: true
 
 ---
 
-### NeoReadability
+### Neo Readability
 
 Text Readability Analyzer
 
@@ -269,7 +276,7 @@ Text Readability Analyzer
 
 ---
 
-### NeoMarkdow 
+### Neo Markdow 
 
 **Um simples editor de Markdow**
 
@@ -281,7 +288,7 @@ Text Readability Analyzer
 
 ---
 
-### NeoLatex 
+### Neo Latex 
 
 **Um simples editor de Latex**
 
@@ -293,7 +300,7 @@ Text Readability Analyzer
 
 ---
 
-### NeoCursos 
+### Neo Cursos 
 
 **Venda de cursos on-line**
 
@@ -305,7 +312,7 @@ Text Readability Analyzer
 
 ---
 
-### NeoPLNChatbot 
+### Neo PLN Chatbot 
 
 **Construtor de Chatbots com PLN (intenção e response)**
 
@@ -343,7 +350,7 @@ Exlui páginas do PDF e realiza Merge
 
 ---
 
-### Chatbot Eliza
+<!-- ### Chatbot Eliza
 
 **Versão do Eliza com casamento de padrão**
 
@@ -353,6 +360,9 @@ Exlui páginas do PDF e realiza Merge
 
 ![image](/images/elizaraiz.png)
 
+-->
+
+<!--
 **Versão do Eliza com LLM**
 
 - [Link (↗)](https://giseldo-eliza-llm.hf.space)
@@ -361,9 +371,9 @@ Exlui páginas do PDF e realiza Merge
 
 ![image](/images/elizallm.png)
 
----
+-->
 
-### NeoChatbots
+### Neo Chatbots
 
 **Chatbots com RAG**
 
@@ -395,7 +405,7 @@ Chatbots com inteligência artificial. Um chatbot que conversa sobre o manual do
 
 ---
 
-### Previsão de Notas com aprendizagem de máquina (hugging face)
+### Previsão de Notas com AM
 
 - [Link (↗)](https://giseldo-predictstudentperformance.hf.space)
 
