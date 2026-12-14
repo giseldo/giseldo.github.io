@@ -72,11 +72,11 @@ pygmentsCodefencesGuessSyntax = true
     identifier = "jogos"
     weight = 3
 
-[[menu.main]]
-    name = "Youtube (↗)"
-    identifier = "youtube"
-    url = "http://youtube.com/giseldoneo"
-    weight = 4
+#[[menu.main]]
+#    name = "Youtube (↗)"
+#    identifier = "youtube"
+#    url = "http://youtube.com/giseldoneo"
+#    weight = 4
 
 #[[menu.main]]
 #    name = "Blog no Hashnode (↗)"
