@@ -123,31 +123,11 @@ toc: true
 
 **Gerador de QRCODE**
 
-- [Link (↗)](https://v0-neo-scholar-search.vercel.app)
+- [Link (↗)](https://giseldo.github.io/)
 
 <!-- [Código-fonte (↗)](https://github.com/giseldo/neoqrcode) -->
 
 ![image](/images/neoqrcode.png)
-
----
-
-### Neojavarancho
-
-**Jogo para aprender java, clone do javaranch**
-
-- [Link (↗)](https://javarancho.vercel.app/)
-
-![image](https://github.com/user-attachments/assets/3a8a7673-09aa-4015-bd99-a6116b845ef5)
-
----
-
-### Neojavapalavras
-
-**Jogo para aprender as palavras reservadas em java**
-
-- [Link (↗)](https://neojavapalavras.vercel.app/)
-
-![image](https://github.com/user-attachments/assets/898f7719-9a4b-4b49-b2b3-3710700263b5)
 
 ---
 
