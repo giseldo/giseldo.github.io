@@ -7,8 +7,6 @@ draft: false
 toc: true
 ---
 
-## Índice
-
 <!-- NeoAdvocate - Um software de gestão de advocacia (prototipo)
 - [Link (↗)](https://v0-new-project-rvge2mxlgpt.vercel.app/) [Código-fonte (↗)](https://github.com/giseldo/neoadvocate)  [image](https://github.com/user-attachments/assets/c8d9dffa-9bb3-44e8-a077-ef0c4f2f6bc6) ![image](https://github.com/user-attachments/assets/b5cbf3f0-6518-46e0-8a0c-0fe1998f4185) -->
 <!-- Neo ClassRoom V0 (supabase) https://v0.dev/chat/neo-classroom-clone-D6qhyfkw8hvhttps://v0.dev/chat/neo-classroom-clone-D6qhyfkw8hv  -->
@@ -18,46 +16,44 @@ toc: true
 - [Código-fonte (↗)](https://github.com/giseldo/neodinamicasistemas-v0)
 ![image](https://github.com/user-attachments/assets/e94d03bb-c9e9-4207-943c-fefb1fda3a25)
 ![image](https://github.com/user-attachments/assets/0cbfc7ea-ee5d-49f3-9b0a-17724a96ee1c) -->
-<!-- Neo Dinamica Sistemas --> <!-- Neo Advocate -->
+<!-- Neo Dinamica Sistemas --> 
+<!-- Neo Advocate -->
 
-- [Neo Chat Desktop - Converse com modelos de linguagem](#neochatdesktop)
-- [Neo Review - Sistema para suportar revisão sistemática](#neoreview)
-- [Mathx - Matemática divertida](#mathx)
-- [Axis - Auxílio ao estudante](#axis)
-- [Neo Mind Map - Um criador de mapa mental](#neomindmap)
-- [Neo Mermaid - Um simples editor de Mermaid](#neomermaid)
-- [Neo Markdow - Um Editor markdown com Inteligência Artificial](#neomarkdow)
-- [Neo Qrcode - Cria QRCode](#neoqrcode)
-- [Neo Java Rancho - Aprendendo java com Jogos](#neojavarancho)
-- [Neo Java Palavras - Aprendendo java com Jogos](#neojavapalavras)
-- [Neurobio - Gera material para neurodivergentes](#neurobio)
-- [Neo Scholar Search - Um busca de artigos no Semantic Scholar](#neoscholarsearch)
-- [Neo Sistema Especialista - Um sistema especialista (supabase)](#neosistemaespecialista)
-- [Neo Gerador Questoes - Um Gerador de Questões com Inteligência Artificial](#neogeradorquestoes)
-- [Neo Kambam Pomodoro - Um Kambam com Pomodoro (neon)](#neokambampomodoro)
-- [Neo AIML Editor - Cria Chatbots com AIML](#neoaimleditor)
-- [Neo Deteccao Fraude -  Detecção de fraudes em contratos com IA (beta)](#neodeteccaofraude)
-- [Neo BPMN EditorIO - Crie diagramas BPMN conversando com BPMN.io](#neobpmneditorio)
-- [Neo BPMN Editor - Um simples modelador visual de BPMN](#neobpmneditor) 
-- [Neo Readability - Text Readability Analyzer](#neoreadability)
-- [Neo Markdow - Um simples editor de Markdow](#neomarkdow)
-- [Neo Latex - Um simples editor de Latex](#neolatex)
-- [Neo Cursos - Venda de cursos on-line (supabase)](#neocursos)
-- [Neo PLN Chatbot - Construtor de Chatbots com PLN (intenção e response)](#neoplnchatbot)
-- [Neo PDF Editor - Neo PDF Editor](#neopdfeditor)
-- [Neo AVA - Ambiente Virtual de Aprendizagem com Autorregulação](#neoava)
-- [Chatbot Eliza](#chatbot-eliza)
-- [Neo Chatbots - Chatbots com RAG](#neochatbots)
-- [Neo Study - Um Gerador de Plano de estudo com IA](#neostudy)
-- [Neo Calendar - Calendário de eventos científicos](#neocalendar)
-- [Previsão de Notas com aprendizagem de máquina](#previsão-de-notas-com-aprendizagem-de-máquina-hugging-face)
-- [Neo Google Sala de Aula](#neo-google-sala-de-aula)
-- [Neo User Story Tutor - Um software para Previsão e melhoria de User Stories (streamlit)](#neo-user-story-tutor)
-- [Neo Sistema Especialista - Um simples Sistema Especialista (streamlit)](#neo-sistema-especialista)
-- [Neo Story Point - Estimador de Story Points com Inteligência Artificial](#neo-story-point)
-
----
-
+<!-- [Neo Chat Desktop - Converse com modelos de linguagem](#neochatdesktop) -->
+<!-- [Neo Review - Sistema para suportar revisão sistemática](#neoreview) -->
+<!-- [Mathx - Matemática divertida](#mathx) -->
+<!-- [Axis - Auxílio ao estudante](#axis) -->
+<!-- [Neo Mind Map - Um criador de mapa mental](#neomindmap) -->
+<!-- [Neo Mermaid - Um simples editor de Mermaid](#neomermaid) -->
+<!-- [Neo Markdow - Um Editor markdown com Inteligência Artificial](#neomarkdow) -->
+<!-- [Neo Qrcode - Cria QRCode](#neoqrcode) -->
+<!-- [Neo Java Rancho - Aprendendo java com Jogos](#neojavarancho) -->
+<!-- [Neo Java Palavras - Aprendendo java com Jogos](#neojavapalavras) -->
+<!-- [Neurobio - Gera material para neurodivergentes](#neurobio) -->
+<!-- [Neo Scholar Search - Um busca de artigos no Semantic Scholar](#neoscholarsearch) -->
+<!-- [Neo Sistema Especialista - Um sistema especialista (supabase)](#neosistemaespecialista) -->
+<!-- [Neo Gerador Questoes - Um Gerador de Questões com Inteligência Artificial](#neogeradorquestoes) -->
+<!-- [Neo Kambam Pomodoro - Um Kambam com Pomodoro (neon)](#neokambampomodoro) -->
+<!-- [Neo AIML Editor - Cria Chatbots com AIML](#neoaimleditor) -->
+<!-- [Neo Deteccao Fraude -  Detecção de fraudes em contratos com IA (beta)](#neodeteccaofraude) -->
+<!-- [Neo BPMN EditorIO - Crie diagramas BPMN conversando com BPMN.io](#neobpmneditorio) -->
+<!-- [Neo BPMN Editor - Um simples modelador visual de BPMN](#neobpmneditor) -->
+<!-- [Neo Readability - Text Readability Analyzer](#neoreadability) -->
+<!-- [Neo Markdow - Um simples editor de Markdow](#neomarkdow) -->
+<!-- [Neo Latex - Um simples editor de Latex](#neolatex) -->
+<!-- [Neo Cursos - Venda de cursos on-line (supabase)](#neocursos) -->
+<!-- [Neo PLN Chatbot - Construtor de Chatbots com PLN (intenção e response)](#neoplnchatbot) -->
+<!-- [Neo PDF Editor - Neo PDF Editor](#neopdfeditor) -->
+<!-- [Neo AVA - Ambiente Virtual de Aprendizagem com Autorregulação](#neoava) -->
+<!-- [Chatbot Eliza](#chatbot-eliza) -->
+<!-- [Neo Chatbots - Chatbots com RAG](#neochatbots) -->
+<!-- [Neo Study - Um Gerador de Plano de estudo com IA](#neostudy) -->
+<!-- [Neo Calendar - Calendário de eventos científicos](#neocalendar) -->
+<!-- [Previsão de Notas com aprendizagem de máquina](#previsão-de-notas-com-aprendizagem-de-máquina-hugging-face) -->
+<!-- [Neo Google Sala de Aula](#neo-google-sala-de-aula) -->
+<!-- [Neo User Story Tutor - Um software para Previsão e melhoria de User Stories (streamlit)](#neo-user-story-tutor) -->
+<!-- [Neo Sistema Especialista - Um simples Sistema Especialista (streamlit)](#neo-sistema-especialista) -->
+<!-- [Neo Story Point - Estimador de Story Points com Inteligência Artificial](#neo-story-point) -->
 
 ### Neochatdesktop
 
