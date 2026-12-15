@@ -130,7 +130,7 @@ toc: true
 
 **Gerador de QRCODE**
 
-- [Link (↗)](https://giseldo.github.io/)
+- [Link (↗)](https://neoqrcode.vercel.app/)
 
 <!-- [Código-fonte (↗)](https://github.com/giseldo/neoqrcode) -->
 
