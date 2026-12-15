@@ -344,7 +344,7 @@ Exlui páginas do PDF e realiza Merge
 
 **Ambiente Virtual de Aprendizagem com Autorregulação**
 
-- [Link (↗)](https://autorregulacao.streamlit.app/)
+- [Link (↗)](https://neoava-ara.vercel.app/)
 
 ![image](/images/neoava.png)
 
