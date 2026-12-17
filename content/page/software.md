@@ -56,9 +56,17 @@ toc: true
 <!-- [Neo Story Point - Estimador de Story Points com Inteligência Artificial](#neo-story-point) -->
 
 
-### Neochat Desktop Mistral
+### NeoChat Mistral
 
-**Um Workspace de IA para conversar com Mistral em RUST**
+**Cliente desktop em Rust para Windows para conversar com modelos da Mistral**
+
+Aplicativo nativo e gratuito (código aberto, licença MIT), com respostas em streaming, histórico local de conversas, skills ativáveis e anexos. Download nas Releases do GitHub; você usa a sua própria conta ou chave de API da Mistral.
+
+- [Link (↗)](https://neochat-mistral-site.vercel.app/)
+
+- [Código-fonte (↗)](https://github.com/giseldo/neochat-mistral)
+
+![image](https://raw.githubusercontent.com/giseldo/neochat-mistral/master/assets/neochat-logo.png)
 
 ---
 
