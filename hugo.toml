@@ -55,12 +55,6 @@ pygmentsCodefencesGuessSyntax = true
     weight = 1
 
 [[menu.main]]
-    name = "Livros (↗)"
-    identifier = "livros"
-    url = "https://giseldo.github.io/neolivros/"
-    weight = 2
-
-[[menu.main]]
     name = "Site de livros (↗)"
     identifier = "site-livros"
     url = "https://neolivros.vercel.app/"
