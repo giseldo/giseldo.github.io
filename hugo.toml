@@ -72,6 +72,12 @@ pygmentsCodefencesGuessSyntax = true
     identifier = "jogos"
     weight = 3
 
+[[menu.main]]
+    name = "Jogos educacionais Alana (↗)"
+    url = "https://alananeo.vercel.app/"
+    identifier = "jogos-alana"
+    weight = 4
+
 #[[menu.main]]
 #    name = "Youtube (↗)"
 #    identifier = "youtube"
