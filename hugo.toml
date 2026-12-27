@@ -60,6 +60,12 @@ pygmentsCodefencesGuessSyntax = true
     url = "https://giseldo.github.io/neolivros/"
     weight = 2
 
+[[menu.main]]
+    name = "Site de livros (↗)"
+    identifier = "site-livros"
+    url = "https://neolivros.vercel.app/"
+    weight = 3
+
 #[[menu.main]]
 #    name = "Curso IA (↗)"
 #    identifier = "Cuso de IA"
@@ -70,13 +76,13 @@ pygmentsCodefencesGuessSyntax = true
     name = "Jogos educacionais de Giseldo (↗)"
     url = "https://giseldo.github.io/jogos/"
     identifier = "jogos"
-    weight = 3
+    weight = 4
 
 [[menu.main]]
     name = "Jogos educacionais Alana (↗)"
     url = "https://alananeo.vercel.app/"
     identifier = "jogos-alana"
-    weight = 4
+    weight = 5
 
 #[[menu.main]]
 #    name = "Youtube (↗)"
