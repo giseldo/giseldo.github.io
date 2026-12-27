@@ -67,7 +67,7 @@ pygmentsCodefencesGuessSyntax = true
 #    weight = 3
 
 [[menu.main]]
-    name = "Jogos Educacionais (↗)"
+    name = "Jogos educacionais de Giseldo (↗)"
     url = "https://giseldo.github.io/jogos/"
     identifier = "jogos"
     weight = 3
