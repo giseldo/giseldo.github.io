@@ -56,6 +56,16 @@ toc: true
 <!-- [Neo Story Point - Estimador de Story Points com Inteligência Artificial](#neo-story-point) -->
 
 
+### Neo Aventuras Fantásticas
+
+**Livro-jogo com fichas, dados e batalhas automáticas, para jogar no navegador**
+
+- [Link (↗)](https://neoaventurasfantasticas.vercel.app/)
+
+![image](/images/neoaventurasfantasticas.png)
+
+---
+
 ### NeoChat Mistral
 
 **Cliente desktop em Rust para Windows para conversar com modelos da Mistral**
