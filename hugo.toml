@@ -67,7 +67,7 @@ pygmentsCodefencesGuessSyntax = true
     weight = -1
 
 [[menu.main]]
-    name = "Blog no Substack (↗)"
+    name = "Substack (↗)"
     url = "https://giseldo.substack.com/"
     identifier = "substack"
     weight = 2
@@ -79,7 +79,7 @@ pygmentsCodefencesGuessSyntax = true
     weight = 3
 
 [[menu.main]]
-    name = "Site de livros (↗)"
+    name = "Livros (↗)"
     identifier = "site-livros"
     url = "https://neolivros.vercel.app/"
     weight = 3
@@ -91,13 +91,13 @@ pygmentsCodefencesGuessSyntax = true
 #    weight = 3
 
 [[menu.main]]
-    name = "Jogos educacionais de Giseldo (↗)"
+    name = "Jogos Java (↗)"
     url = "https://giseldo.github.io/jogos/"
     identifier = "jogos"
     weight = 4
 
 [[menu.main]]
-    name = "Jogos educacionais Alana (↗)"
+    name = "Jogos Alana (↗)"
     url = "https://alananeo.vercel.app/"
     identifier = "jogos-alana"
     weight = 5
