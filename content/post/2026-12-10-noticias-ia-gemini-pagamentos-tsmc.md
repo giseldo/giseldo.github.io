@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-10T08:33:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Agentes", "Semicondutores"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três notícias divulgadas em 9 e 10 de dezembro de 2026.

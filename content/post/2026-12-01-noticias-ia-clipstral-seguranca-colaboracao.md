@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-01T08:36:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Mistral", "Segurança", "Pesquisa"]
+categories: ["noticias"]
 ---
 
 Nesta edição de 1º de dezembro, reunimos novidades divulgadas desde 30 de novembro.

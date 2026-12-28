@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-11-29T08:00:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Robótica", "Pesquisa", "Educação"]
+categories: ["noticias"]
 ---
 
 Neste domingo, 29 de novembro, destacamos duas notícias do dia e uma pesquisa científica publicada nesta semana, repercutida hoje.

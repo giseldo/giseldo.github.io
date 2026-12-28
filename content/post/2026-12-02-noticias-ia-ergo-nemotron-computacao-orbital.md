@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-02T08:36:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Amazon", "NVIDIA", "Infraestrutura"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos anúncios divulgados em 1º de dezembro e notícias da manhã de 2 de dezembro de 2026.

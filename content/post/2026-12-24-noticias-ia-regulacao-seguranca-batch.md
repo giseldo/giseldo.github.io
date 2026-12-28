@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-24T08:52:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Regulação", "Google DeepMind", "Vercel"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três pautas divulgadas ou repercutidas entre 22 e 24 de dezembro de 2026.

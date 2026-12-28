@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-11-25T08:00:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Pesquisa", "LLM", "Inovação"]
+categories: ["noticias"]
 ---
 
 Nesta quarta-feira, 25 de novembro de 2026, destacamos três notícias recentes sobre aplicações científicas, adoção empresarial e democratização da inteligência artificial.

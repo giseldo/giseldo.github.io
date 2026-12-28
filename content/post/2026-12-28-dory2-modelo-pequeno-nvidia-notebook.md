@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-28T01:00:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Nvidia", "Dory", "llama.cpp", "Python", "Google Colab"]
+categories: ["tutoriais"]
 ---
 
 ![Um modelo pequeno rodando no seu notebook](/images/dory/capa-dory.png)

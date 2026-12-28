@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-11-26T08:00:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "LLM", "Segurança", "Governança"]
+categories: ["noticias"]
 ---
 
 Nesta quinta-feira, 26 de novembro, três acontecimentos destacam desafios de infraestrutura, segurança e governança da inteligência artificial.

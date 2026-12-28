@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-11-22T08:54:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Pesquisa", "Matemática", "Computação em Nuvem"]
+categories: ["noticias"]
 ---
 
 Neste domingo, **22 de novembro de 2026**, o principal destaque é a verificação formal de uma demonstração matemática desenvolvida com auxílio de IA. Como o fluxo de anúncios corporativos costuma ser menor no fim de semana, a seleção também recupera resultados publicados na sexta-feira (20), sem repetir os assuntos da edição de sábado.

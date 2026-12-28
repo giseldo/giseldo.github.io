@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-16T08:44:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Sakana AI", "Google", "OpenAI"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três publicações de 15 e 16 de dezembro de 2026.

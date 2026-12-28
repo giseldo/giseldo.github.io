@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-11-28T08:15:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Segurança", "Criptografia", "Infraestrutura"]
+categories: ["noticias"]
 ---
 
 Neste sábado, 28 de novembro, destacamos três reportagens recentes sobre a evolução da governança e da infraestrutura de inteligência artificial. A seleção distingue propostas legislativas, riscos hipotéticos e estratégias governamentais.

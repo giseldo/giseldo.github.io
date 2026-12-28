@@ -10,7 +10,7 @@
 
 {{- if $titulo }}
 <header class="page-header container">
-  <h1 class="page-title">{{ if .Data.Singular }}#{{ end }}{{ $titulo }}</h1>
+  <h1 class="page-title">{{ if eq .Data.Singular "tag" }}#{{ end }}{{ $titulo }}</h1>
   {{- with $subtitulo }}
   <p class="page-subtitle">{{ . }}</p>
   {{- end }}

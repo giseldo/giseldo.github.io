@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-11-24T08:22:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "LLM", "Saúde", "Educação"]
+categories: ["noticias"]
 ---
 
 Nesta terça-feira, **24 de novembro de 2026**, os destaques incluem a atualização do ChatGPT, a disponibilização de modelos especializados em saúde e um investimento em formação universitária. A seleção considera anúncios de ontem e notícias desta manhã, sem repetir as pautas das três edições anteriores.

@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-11-20"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "LLM", "Tecnologia"]
+categories: ["noticias"]
 ---
 
 A semana de 16 a 20 de novembro de 2026 reuniu lançamentos de modelos de IA, novidades para desenvolvedores e discussões sobre segurança e governança. Confira os destaques e por que eles importam.

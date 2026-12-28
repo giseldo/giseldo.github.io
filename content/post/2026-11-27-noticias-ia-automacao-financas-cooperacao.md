@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-11-27T08:00:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Automação", "Governança"]
+categories: ["noticias"]
 ---
 
 Nesta sexta-feira, 27 de novembro, selecionamos três notícias publicadas hoje ou nos últimos dois dias, distinguindo anúncios institucionais de estimativas comerciais.

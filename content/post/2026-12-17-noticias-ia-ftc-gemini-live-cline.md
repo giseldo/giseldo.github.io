@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-17T08:07:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Google", "Educação", "Replit"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três anúncios de 16 de dezembro de 2026, verificados na manhã de 17 de dezembro.

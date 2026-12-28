@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-15T08:33:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "OpenAI", "DeepSeek", "Semicondutores"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três notícias divulgadas em 14 e 15 de dezembro de 2026.

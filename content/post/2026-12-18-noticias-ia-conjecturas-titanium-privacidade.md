@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-18T08:34:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Anthropic", "Google", "Segurança"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três notícias divulgadas entre 16 e 18 de dezembro de 2026.

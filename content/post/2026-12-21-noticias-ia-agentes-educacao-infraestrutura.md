@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-21T08:10:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "OpenAI", "Anthropic", "Educação"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três pautas divulgadas ou repercutidas entre 20 e 21 de dezembro de 2026.

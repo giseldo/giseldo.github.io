@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-26T08:05:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Modelos de Linguagem", "OpenAI", "Energia"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três novidades divulgadas ou atualizadas entre 23 e 26 de dezembro de 2026.

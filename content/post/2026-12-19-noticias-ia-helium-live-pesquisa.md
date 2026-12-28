@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-19T08:23:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Google", "OpenAI", "Anthropic"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três anúncios de 18 de dezembro, verificados na manhã de 19 de dezembro de 2026.

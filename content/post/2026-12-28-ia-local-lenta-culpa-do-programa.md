@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-28T03:20:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Qwen", "llama.cpp", "Python", "Google Colab"]
+categories: ["tutoriais"]
 ---
 
 ![Sua IA local está lenta? Talvez o culpado seja o programa, não o computador](/images/qwen4-app/capa-app-lento.png)

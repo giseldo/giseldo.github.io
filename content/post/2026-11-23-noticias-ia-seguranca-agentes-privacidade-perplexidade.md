@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-11-23T08:43:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Segurança", "LLM", "Governança"]
+categories: ["noticias"]
 ---
 
 Nesta segunda-feira, **23 de novembro de 2026**, a pauta de inteligência artificial é marcada por segurança operacional, privacidade de dados e avaliação dos avanços dos modelos. Esta seleção reúne fatos divulgados em 22 e 23 de novembro e evita repetir os assuntos centrais das edições anteriores.

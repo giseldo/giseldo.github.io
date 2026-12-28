@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-25T08:04:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Cibersegurança", "Semicondutores", "Ética"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três pautas divulgadas ou repercutidas entre 23 e 25 de dezembro de 2026.

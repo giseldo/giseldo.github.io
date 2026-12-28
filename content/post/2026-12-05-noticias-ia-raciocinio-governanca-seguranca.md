@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-05T08:41:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Pesquisa", "Governança", "Segurança"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos notícias de 4 e 5 de dezembro de 2026.

@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-23T08:02:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Kimi", "Anthropic", "OpenHands"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três novidades divulgadas em 22 de dezembro e verificadas na manhã do dia 23.

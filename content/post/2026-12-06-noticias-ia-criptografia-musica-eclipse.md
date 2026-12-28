@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-06T08:02:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Segurança", "Programação"]
+categories: ["noticias"]
 ---
 
 Nesta edição de domingo, reunimos anúncios publicados entre 3 e 5 de dezembro de 2026.

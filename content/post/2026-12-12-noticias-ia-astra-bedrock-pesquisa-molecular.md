@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-12T08:06:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "OpenAI", "Agentes", "Pesquisa"]
+categories: ["noticias"]
 ---
 
 Nesta edição de sábado, reunimos publicações de 10 e 11 de dezembro de 2026.

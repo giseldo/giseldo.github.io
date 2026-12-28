@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-11-21T08:12:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Agentes de IA", "Segurança", "Tecnologia"]
+categories: ["noticias"]
 ---
 
 Neste sábado, **21 de novembro de 2026**, reunimos anúncios e acontecimentos confirmados nas últimas 24–48 horas. Como ainda é manhã, parte das notícias mais relevantes foi divulgada na sexta-feira (20). A seleção evita repetir os lançamentos de modelos já abordados na edição anterior.

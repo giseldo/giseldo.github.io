@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-27T08:45:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Semicondutores", "llama.cpp", "Cibersegurança"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três pautas publicadas em 27 de dezembro de 2026.

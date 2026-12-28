@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-22T08:59:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Anthropic", "OpenAI", "Mistral"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três anúncios de 21 de dezembro de 2026, verificados na manhã do dia 22.

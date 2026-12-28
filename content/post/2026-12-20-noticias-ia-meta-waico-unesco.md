@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-12-20T08:51:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Meta", "Governança", "Educação"]
+categories: ["noticias"]
 ---
 
 Nesta edição, reunimos três notícias divulgadas ou atualizadas entre 18 e 20 de dezembro de 2026.

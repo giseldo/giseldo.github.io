@@ -6,6 +6,7 @@ author: "Giseldo Neo"
 date: "2026-11-30T08:53:00-03:00"
 draft: false
 tags: ["Inteligência Artificial", "Notícias", "Direitos Autorais", "Pesquisa", "Finanças"]
+categories: ["noticias"]
 ---
 
 Nesta segunda-feira, 30 de novembro, destacamos duas notícias do dia e uma iniciativa recente de pesquisa sobre confiabilidade de modelos de linguagem.

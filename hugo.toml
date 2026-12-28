@@ -55,6 +55,18 @@ pygmentsCodefencesGuessSyntax = true
     weight = 1
 
 [[menu.main]]
+    name = "Notícias"
+    url = "/categories/noticias/"
+    identifier = "noticias"
+    weight = 2
+
+[[menu.main]]
+    name = "Tutoriais"
+    url = "/categories/tutoriais/"
+    identifier = "tutoriais"
+    weight = 2
+
+[[menu.main]]
     name = "Blog no Substack (↗)"
     url = "https://giseldo.substack.com/"
     identifier = "substack"
