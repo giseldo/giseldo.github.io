@@ -55,6 +55,18 @@ pygmentsCodefencesGuessSyntax = true
     weight = 1
 
 [[menu.main]]
+    name = "Blog no Substack (↗)"
+    url = "https://giseldo.substack.com/"
+    identifier = "substack"
+    weight = 2
+
+[[menu.main]]
+    name = "Cursos (↗)"
+    url = "https://giseldo.github.io/cursos/"
+    identifier = "cursos"
+    weight = 3
+
+[[menu.main]]
     name = "Site de livros (↗)"
     identifier = "site-livros"
     url = "https://neolivros.vercel.app/"
@@ -89,10 +101,6 @@ pygmentsCodefencesGuessSyntax = true
 #    url = "http://giseldo.hashnode.dev/"
 #    weight = 4
 
-#[[menu.main]]
-#    name = "Cursos (↗)"
-#    url = "http://giseldo.github.io/cursos/"
-#   weight = 3
 
 
 
