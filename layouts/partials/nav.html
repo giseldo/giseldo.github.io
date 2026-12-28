@@ -43,13 +43,13 @@
 
   <div class="sidebar-foot">
     <ul class="social" aria-label="Redes sociais">
-      {{- range .Site.Data.beautifulhugo.social.social_icons }}
+      {{- range append .Site.Data.social_extra.social_icons .Site.Data.beautifulhugo.social.social_icons }}
         {{- if isset $.Site.Params.author .id }}
           {{- $valor := index $.Site.Params.author .id }}
           {{- $href := cond (or (hasPrefix $valor "http://") (hasPrefix $valor "https://")) $valor (printf .url $valor) }}
       <li>
         <a class="icon-btn" {{ if .rel }}rel="{{ .rel }}" {{ end }}href="{{ $href }}" title="{{ .title }}" aria-label="{{ .title }}">
-          <i class="{{ .icon }}" aria-hidden="true"></i>
+          {{ with .svg }}{{ partial "icon.html" . }}{{ else }}<i class="{{ .icon }}" aria-hidden="true"></i>{{ end }}
         </a>
       </li>
         {{- end }}

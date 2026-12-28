@@ -46,6 +46,7 @@ pygmentsCodefencesGuessSyntax = true
   instagram = "neogiseldo"
   youtube = "user/giseldoneo"
   kaggle = "giseldo"
+  huggingface = "giseldo"
   discord = "https://discord.gg/NTdaT2Uf37"
 
 [[menu.main]]

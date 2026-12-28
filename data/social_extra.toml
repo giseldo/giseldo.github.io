@@ -1,0 +1,7 @@
+# Redes sociais que o tema beautifulhugo não traz.
+# "svg" é o nome de um ícone em layouts/partials/icon.html.
+[[social_icons]]
+id = "huggingface"
+url = "https://huggingface.co/%s"
+title = "Hugging Face"
+svg = "huggingface"
