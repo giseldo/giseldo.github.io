@@ -48,7 +48,7 @@
           {{- $valor := index $.Site.Params.author .id }}
           {{- $href := cond (or (hasPrefix $valor "http://") (hasPrefix $valor "https://")) $valor (printf .url $valor) }}
       <li>
-        <a class="icon-btn" {{ if .rel }}rel="{{ .rel }}" {{ end }}href="{{ $href }}" title="{{ .title }}" aria-label="{{ .title }}">
+        <a class="icon-btn" target="_blank" rel="{{ with .rel }}{{ . }} {{ end }}noopener" href="{{ $href }}" title="{{ .title }}" aria-label="{{ .title }}">
           {{ with .svg }}{{ partial "icon.html" . }}{{ else }}<i class="{{ .icon }}" aria-hidden="true"></i>{{ end }}
         </a>
       </li>
