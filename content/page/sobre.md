@@ -47,7 +47,7 @@ Alana Neo é Doutoranda em Ciência da Computação na Universidade Federal de C
 
 [Research Gate](https://www.researchgate.net/profile/Giseldo-Neo)
 
-[Instagram](http://instagram.com/neogiseldo)
+[Instagram](http://instagram.com/giseldoneo)
 
 [LinkedIn](https://www.linkedin.com/in/giseldo-neo-65b252b/)
 
