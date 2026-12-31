@@ -24,7 +24,8 @@ pygmentsCodefencesGuessSyntax = true
 [Params]
   homeTitle = "Giseldo Neo"
   subtitle = "Inteligência artificial, código e experimentos com Giseldo Neo."
-  # logo = "img/avatar-icon.png" 
+  # imagem padrão ao compartilhar links; para trocar em um post, use share_img no cabeçalho dele
+  logo = "img/compartilhar.png"
   favicon = "img/favicon.ico"
   dateFormat = "02/01/2006"
   mainSections = ["post"]

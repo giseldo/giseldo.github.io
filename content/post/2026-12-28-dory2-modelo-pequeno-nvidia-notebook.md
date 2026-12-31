@@ -4,6 +4,7 @@ subtitle: "Como rodar o Nemotron Labs Dory2.0 4B numa placa de 6 GB, ou de graç
 description: "Passo a passo para rodar o Dory2.0 4B da Nvidia localmente com llama.cpp e conversar com ele em Python."
 author: "Giseldo Neo"
 date: "2026-12-28T01:00:00-03:00"
+share_img: "/images/dory/capa-dory.png"
 draft: false
 tags: ["Inteligência Artificial", "Nvidia", "Dory", "llama.cpp", "Python", "Google Colab"]
 categories: ["tutoriais"]

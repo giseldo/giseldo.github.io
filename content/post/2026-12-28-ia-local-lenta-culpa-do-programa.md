@@ -4,6 +4,7 @@ subtitle: "O mesmo Qwen4-35B-A3B, no mesmo computador, rodando devagar ou rápid
 description: "As quatro escolhas que mais pesam na velocidade de um modelo local, um passo a passo com llama.cpp numa placa de 6 GB e um script em Python para medir tokens por segundo."
 author: "Giseldo Neo"
 date: "2026-12-28T03:20:00-03:00"
+share_img: "/images/qwen4-app/capa-app-lento.png"
 draft: false
 tags: ["Inteligência Artificial", "Qwen", "llama.cpp", "Python", "Google Colab"]
 categories: ["tutoriais"]
