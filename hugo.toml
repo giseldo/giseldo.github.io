@@ -85,6 +85,12 @@ pygmentsCodefencesGuessSyntax = true
     url = "https://neolivros.vercel.app/"
     weight = 3
 
+[[menu.main]]
+    name = "Livros no Leanpub (↗)"
+    identifier = "leanpub"
+    url = "https://leanpub.com/u/giseldo"
+    weight = 3
+
 #[[menu.main]]
 #    name = "Curso IA (↗)"
 #    identifier = "Cuso de IA"

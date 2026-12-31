@@ -57,6 +57,8 @@ Alana Neo é Doutoranda em Ciência da Computação na Universidade Federal de C
 
 [Currículo - Integra IFAL](https://integra.ifal.edu.br/p/giseldo-da-silva-neo)
 
+[Livros no Leanpub](https://leanpub.com/u/giseldo)
+
 [Projetos no Rpubs](https://rpubs.com/giseldo)
 
 [Projetos no Github](https://github.com/giseldo)
