@@ -413,3 +413,11 @@ Chatbots com inteligência artificial. Um chatbot que conversa sobre o manual do
 ![image](/images/elizallm.png)
 
 -->
+
+---
+
+### Softwares do Kleber
+
+**Veja também os softwares criados pelo Kleber**
+
+- [Softwares do Kleber](/page/software-kleber/)
