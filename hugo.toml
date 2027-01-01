@@ -87,6 +87,12 @@ pygmentsCodefencesGuessSyntax = true
     weight = 3
 
 [[menu.main]]
+    name = "Livros no Hotmart (↗)"
+    identifier = "hotmart"
+    url = "https://hotmart.com/pt-br/club/giseldo-da-silva-neo"
+    weight = 3
+
+[[menu.main]]
     name = "Livros no Leanpub (↗)"
     identifier = "leanpub"
     url = "https://leanpub.com/u/giseldo"
